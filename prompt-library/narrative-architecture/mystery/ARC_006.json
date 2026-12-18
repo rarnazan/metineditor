@@ -1,0 +1,29 @@
+{
+  "ID": "ARC_006",
+  "NAME": "MYSTERY_CLUE_UNCERTAINTY",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Gizemi bilinen-ipucu-olası açıklama-belirsizlik ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konunun kesin cevabı yoksa.",
+  "MECHANISM": [
+    "BILINEN",
+    "IPUCU",
+    "OLASI_ACIKLAMA",
+    "BELIRSIZLIK"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_002",
+    "CUR_004"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Spekülasyonu gerçek gibi sunmak.",
+  "VALIDATION": "Açıklamalar olasılık diliyle işaretli mi?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "gizem",
+    "belirsizlik"
+  ]
+}

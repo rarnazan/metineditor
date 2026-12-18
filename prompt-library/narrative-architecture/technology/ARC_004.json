@@ -1,0 +1,29 @@
+{
+  "ID": "ARC_004",
+  "NAME": "TECHNOLOGY_PROBLEM_SOLUTION",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Teknolojiyi sorun-mekanizma-çözüm-etki ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu bir teknoloji veya mühendislik çözümü ise.",
+  "MECHANISM": [
+    "SORUN",
+    "MEKANIZMA",
+    "COZUM",
+    "ETKI"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_007",
+    "CAU_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Teknik terimlerle bilişsel yük oluşturmak.",
+  "VALIDATION": "Mekanizma terimsiz anlatılabiliyor mu?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "teknoloji",
+    "çözüm"
+  ]
+}

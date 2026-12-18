@@ -1,0 +1,29 @@
+{
+  "ID": "SIN_004",
+  "NAME": "GREED_KNOWLEDGE_VALUE",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "Yeni bilgi isteği ve öğrenilenin değerini artırmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda her bilginin bir sonrakini anlamlı kıldığı bir keşif sırası varsa.",
+  "MECHANISM": [
+    "YENI_BILGI",
+    "DEGERINI_ARTIR",
+    "SONRAKI_KESIF"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_005",
+    "CUR_004"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Bilgi yığma; değeri artmayan bilgi sıralamak.",
+  "VALIDATION": "Her bilgi sonrakine anlam katıyor mu?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "keşif",
+    "bilgi",
+    "değer"
+  ]
+}

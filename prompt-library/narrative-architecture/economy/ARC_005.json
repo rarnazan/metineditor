@@ -1,0 +1,29 @@
+{
+  "ID": "ARC_005",
+  "NAME": "ECONOMY_INCENTIVE_CHAIN",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Ekonomiyi değişken-teşvik-mekanizma-sonuç ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu bir ekonomik olay veya davranış ise.",
+  "MECHANISM": [
+    "DEGISKEN",
+    "TESVIK",
+    "MEKANIZMA",
+    "SONUC"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "CAU_002",
+    "SIN_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Rakam uydurmak veya doğrulanmamış veri kullanmak.",
+  "VALIDATION": "Sayısal iddialar kaynaklı mı?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "ekonomi",
+    "teşvik"
+  ]
+}

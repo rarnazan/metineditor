@@ -1,0 +1,33 @@
+{
+  "ID": "SIN_001",
+  "NAME": "PRIDE_ASSUMPTION_CHALLENGE",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "İzleyicinin yaygın varsayımını sınamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda yaygın, ancak doğrulanabilir biçimde eksik veya yanlış bir varsayım varsa.",
+  "MECHANISM": [
+    "VARSAYIM",
+    "DOGRULANMIS_GERCEK",
+    "NEDEN"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_001",
+    "CMP_001",
+    "HOOK_001"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "SIN_002"
+  ],
+  "FAILURE_CONDITION": "Kimin söylediği belirsiz 'yaygın inanış' uydurmak; yapay ters köşe.",
+  "VALIDATION": "Varsayım gerçekten yaygın ve çürütme kaynaklı mı?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "varsayım",
+    "yanılgı",
+    "tahmin",
+    "ters köşe"
+  ]
+}

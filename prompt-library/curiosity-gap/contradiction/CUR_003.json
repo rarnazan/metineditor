@@ -1,0 +1,28 @@
+{
+  "ID": "CUR_003",
+  "NAME": "VERIFIED_CONTRADICTION",
+  "CATEGORY": "CURIOSITY_GAP",
+  "PURPOSE": "İki doğrulanmış olgunun çeliştiği noktayı açıklamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda birbiriyle çelişir görünen iki doğrulanmış olgu varsa.",
+  "MECHANISM": [
+    "OLGU_A",
+    "OLGU_B_CELISIR",
+    "ACIKLAMA"
+  ],
+  "EXPECTED_OUTPUT": "Doğal merak ve her boşluk için planlanmış tamamlanma.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_006",
+    "CMP_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Çelişkinin yalnızca anlatım biçiminden doğması.",
+  "VALIDATION": "İki olgu da bağımsız doğrulandı mı?",
+  "NATURALNESS_CONSTRAINT": "Merak boşluğu konuyla ilgili ve gerçek olmalı; sahte boşluk üretilmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "çelişki",
+    "paradoks"
+  ]
+}

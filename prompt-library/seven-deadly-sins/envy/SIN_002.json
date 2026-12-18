@@ -1,0 +1,32 @@
+{
+  "ID": "SIN_002",
+  "NAME": "ENVY_NATURAL_COMPARISON",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "İki durum arasındaki gerçek farkı ve nedenini merak ettirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda ölçülebilir veya gözlenebilir iki durum ve nedeni açıklanabilir bir fark varsa.",
+  "MECHANISM": [
+    "IKI_DURUM",
+    "FARK",
+    "NEDEN",
+    "MEKANIZMA"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "CAU_001",
+    "CMP_002"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "SIN_001"
+  ],
+  "FAILURE_CONDITION": "Zorlama karşılaştırma; kıyaslanamaz şeyleri kıyaslamak.",
+  "VALIDATION": "İki durum gerçekten kıyaslanabilir mi, fark doğrulandı mı?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "karşılaştırma",
+    "fark",
+    "neden"
+  ]
+}

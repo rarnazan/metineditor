@@ -1,0 +1,28 @@
+{
+  "ID": "NAT_004",
+  "NAME": "HUMAN_BREATH_RHYTHM",
+  "CATEGORY": "NATURAL_LANGUAGE",
+  "PURPOSE": "Cümleleri tek nefeste söylenebilir hâle getirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Seslendirmesi zor, ek yığılmış veya noktalı virgüllü cümleler varsa.",
+  "MECHANISM": [
+    "UZUN_CUMLE_TESPITI",
+    "BOL",
+    "NEFES_NOKTASI"
+  ],
+  "EXPECTED_OUTPUT": "İnsan konuşması gibi duyulan, şablon hissi taşımayan metin.",
+  "COMPATIBLE_MECHANISMS": [
+    "RHY_003",
+    "NAT_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Bölme sonucu bağıntının kopması.",
+  "VALIDATION": "Bölünmüş cümleler arasında neden-sonuç bağı korundu mu?",
+  "NATURALNESS_CONSTRAINT": "Mekanizma metne iz bırakmaz; yalnızca ses ve ritmi düzeltir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "nefes",
+    "seslendirme"
+  ]
+}

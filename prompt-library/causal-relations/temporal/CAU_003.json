@@ -1,0 +1,26 @@
+{
+  "ID": "CAU_003",
+  "NAME": "BEFORE_AFTER",
+  "CATEGORY": "CAUSAL_RELATIONS",
+  "PURPOSE": "Zaman sırasına bağlı ilişki.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Olaylar kronolojik bağ taşıyorsa.",
+  "MECHANISM": [
+    "ONCE",
+    "SONRA"
+  ],
+  "EXPECTED_OUTPUT": "Cümleler/adımlar arasında açık ve doğru bağıntı.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sıranın nedensellik sanılması.",
+  "VALIDATION": "Sıra ile neden ayrı işaretlendi mi?",
+  "NATURALNESS_CONSTRAINT": "Bağıntı bağlaçla zorlanmaz; bilginin sırası zaten ilişkiyi taşır.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "zaman",
+    "sıra"
+  ]
+}

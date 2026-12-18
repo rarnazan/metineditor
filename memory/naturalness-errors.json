@@ -1,0 +1,41 @@
+{
+  "note": "Denetim ajanlarının gerçekten bulduğu doğallık sorunları (performans verisi değildir).",
+  "records": [
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural/dogallik denetimi, 'Osmanlı olmasaydı' çalışması",
+      "error": "'Anadolu'dan başlayalım' / 'Önce X'e bakalım' rehberlik kalıbı",
+      "mechanism": "NAT_003"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural denetimi",
+      "error": "Art arda 'Peki ...?' soruları ve 'Yaygın anlatıya göre ... Oysa' kalıbı mekanik duruyor",
+      "mechanism": "NAT_003"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural denetimi",
+      "error": "Belirsizlik ifadesi 4–5 kez tekrarlandı (cevap bir tahmin / kimse bilemez / bilemeyiz / makul olan)",
+      "mechanism": "CUR_002"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural denetimi",
+      "error": "Kapanış, ilk soruyu yeniden sorup cevap vermeden bitirdi",
+      "mechanism": "CMP_002"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "ritim-sure denetimi",
+      "error": "Noktalı virgüllü ve ek yığılmış cümleler seslendirmede takılıyor",
+      "mechanism": "NAT_004"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "gerceklik denetimi",
+      "error": "Aynı cümlede farklı çağlara ait aktörler (Safevi/Memlük/Habsburg) ve konunun var olduğu olayın yokluk senaryosuna kanıt gibi kullanılması",
+      "mechanism": "ARC_007"
+    }
+  ]
+}

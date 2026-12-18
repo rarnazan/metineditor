@@ -1,0 +1,34 @@
+{
+  "ID": "CUR_001",
+  "NAME": "PREDICTION_CONTRADICTION",
+  "CATEGORY": "CURIOSITY_GAP",
+  "PURPOSE": "İzleyicinin mevcut tahminini sınamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu gerçek bir beklenti-gerçeklik farkı içeriyorsa.",
+  "MECHANISM": [
+    "BEKLENTI",
+    "TAHMIN",
+    "DOGRULANMIS_CELISKI",
+    "NEDEN",
+    "CEVAP"
+  ],
+  "EXPECTED_OUTPUT": "Doğal merak ve her boşluk için planlanmış tamamlanma.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_001",
+    "CMP_001",
+    "HOOK_001"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "CUR_002"
+  ],
+  "FAILURE_CONDITION": "Yapay çelişki oluşturulması.",
+  "VALIDATION": "Çelişki gerçek ve konuyla ilişkili mi?",
+  "NATURALNESS_CONSTRAINT": "Merak boşluğu konuyla ilgili ve gerçek olmalı; sahte boşluk üretilmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "tahmin",
+    "beklenti",
+    "çelişki"
+  ]
+}

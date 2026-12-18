@@ -1,0 +1,30 @@
+{
+  "ID": "SIN_005",
+  "NAME": "GLUTTONY_DISCOVERY_CHAIN",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "Birbirini besleyen keşiflerle ilerleme hissi.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda her keşfin sonucu bir sonraki keşfin nedeni olabiliyorsa.",
+  "MECHANISM": [
+    "KESIF_A",
+    "KESIF_A_NIN_SONUCU",
+    "KESIF_B"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_004",
+    "CAU_001",
+    "TRN_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Keşifler arasında nedensel bağ olmaması.",
+  "VALIDATION": "Her halka bir öncekinin sonucu mu?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "zincir",
+    "ilerleme",
+    "keşif"
+  ]
+}

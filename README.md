@@ -7,10 +7,13 @@ duygusu üzerine kurulu, doğal ve doğrulanmış Türkçe seslendirme metinleri
 ## Yapı
 
 ```
-CLAUDE.md                 Sistem kuralları (motorlar, katı kurallar, ajan mimarisi)
-.claude/agents/           14 uzman alt ajan (AGENT_01 – AGENT_14)
+CLAUDE.md                 Sistem kuralları (motorlar, katı kurallar, ajan mimarisi, kütüphane §26–43)
+.claude/agents/           18 uzman alt ajan (AGENT_01 – AGENT_18)
 .claude/commands/metin.md /metin komutu — AGENT_00 orkestrasyon akışı
+prompt-library/           Atomik anlatım mekanizmaları (JSON) + index.json
+memory/                   Kullanım kayıtları ve doğallık hataları (performans verisi yok)
 scripts/sure_hesapla.py   Kelime sayısı → tahmini seslendirme süresi
+scripts/kutuphane.py      Kütüphane indeksi, yapısal doğrulama, arama, kayıt
 ciktilar/                 Onaylanan metinler
 ogrenme/                  Gerçek performans verisine dayalı mimari notları
 ```
@@ -52,3 +55,23 @@ python3 scripts/sure_hesapla.py ciktilar/ornek.txt --hiz 140
 | 12 Katı kural denetimi | `kati-kural` | zorunlu |
 | 13 Optimizasyon | `optimizasyon` | koşullu |
 | 14 Öğrenme ve evrim | `ogrenme-evrim` | koşullu (yalnızca gerçek veriyle) |
+| 15 Kütüphane yöneticisi | `kutuphane-yoneticisi` | zorunlu |
+| 16 Mekanizma birleştirici | `mekanizma-birlestirici` | zorunlu |
+| 17 Prompt evrimi | `prompt-evrim` | koşullu (eksiklik varsa) |
+| 18 Prompt validasyonu | `prompt-validator` | koşullu (yeni/değişen mekanizma) |
+
+## Prompt kütüphanesi
+
+`prompt-library/` hazır metin değil, birleştirilebilir mekanizmalar içerir (CLAUDE.md §26–43).
+Başlangıçta her alt klasörde bir mekanizma var (46); kalite sayıdan önemlidir, hedef sayılar
+(240) başarı ölçütü değildir. Yeni mekanizma yalnızca gerçek bir eksiklik görüldüğünde eklenir.
+
+```
+python3 scripts/kutuphane.py dogrula          # yapısal denetim (LIB_RULE_012)
+python3 scripts/kutuphane.py dogrula --yaz    # geçen DRAFT mekanizmaları VALIDATED yapar, indeksi yeniler
+python3 scripts/kutuphane.py ara varsayımsal  # indeksten aday bul
+python3 scripts/kutuphane.py getir CUR_002    # mekanizma dosyasını göster
+```
+
+Durum `VALIDATED` yalnızca yapısal denetimden geçtiği anlamına gelir. Gerçek izleyici verisiyle
+sınanmadığı için hiçbir mekanizma `PERFORMANCE_TESTED` değildir.

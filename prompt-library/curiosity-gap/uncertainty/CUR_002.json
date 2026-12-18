@@ -1,0 +1,33 @@
+{
+  "ID": "CUR_002",
+  "NAME": "HONEST_UNCERTAINTY_GAP",
+  "CATEGORY": "CURIOSITY_GAP",
+  "PURPOSE": "Cevabı bilinemeyen sorularda dürüst ama tatmin edici merak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu varsayımsal, gizemli veya cevabı bilinmeyen bir soru içeriyorsa.",
+  "MECHANISM": [
+    "SORU",
+    "BILINEN",
+    "BILINMEYENIN_SINIRI",
+    "MAKUL_CEVAP_ARALIGI"
+  ],
+  "EXPECTED_OUTPUT": "Doğal merak ve her boşluk için planlanmış tamamlanma.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_006",
+    "ARC_007",
+    "CMP_002"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "CUR_001"
+  ],
+  "FAILURE_CONDITION": "Belirsizliği beş yerde tekrarlamak; kapanışta soruyu yeniden sormak.",
+  "VALIDATION": "Belirsizlik en fazla iki kez (çerçeve + kapanış) söylendi mi, kapanış cevap veriyor mu?",
+  "NATURALNESS_CONSTRAINT": "Merak boşluğu konuyla ilgili ve gerçek olmalı; sahte boşluk üretilmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "belirsizlik",
+    "varsayımsal",
+    "bilinmeyen"
+  ]
+}

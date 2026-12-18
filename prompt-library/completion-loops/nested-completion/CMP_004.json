@@ -1,0 +1,31 @@
+{
+  "ID": "CMP_004",
+  "NAME": "NESTED_COMPLETION_TRACKER",
+  "CATEGORY": "COMPLETION_LOOPS",
+  "PURPOSE": "Açılan her boşluğu kapanış çizelgesiyle izlemek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Birden fazla mikro boşluk açıldıysa.",
+  "MECHANISM": [
+    "BOSLUK_KIMLIGI",
+    "ACILIS",
+    "KISMI",
+    "TAM",
+    "KAPANIS",
+    "DURUM"
+  ],
+  "EXPECTED_OUTPUT": "Açılan boşluğun gerçek bilgiyle kapanması ve tatmin.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_005",
+    "CMP_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Önemli bir boşluğun açık kalması.",
+  "VALIDATION": "Çizelgede 'kapanmadı' durumu kaldı mı?",
+  "NATURALNESS_CONSTRAINT": "Kapanış anlatıyı ilerletmeli; yapay yarım bırakma yapılmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "izleme",
+    "çizelge"
+  ]
+}

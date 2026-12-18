@@ -1,0 +1,30 @@
+{
+  "ID": "ARC_007",
+  "NAME": "HYPOTHETICAL_CONDITION_CHAIN",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Varsayımsal senaryoyu koşul-zincirleme değişim-olası sonuç ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu 'olmasaydı / olsaydı' türünde bir senaryo ise.",
+  "MECHANISM": [
+    "KOSUL",
+    "ZINCIRLEME_DEGISIM",
+    "OLASI_SONUC"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_002",
+    "HOOK_004",
+    "CMP_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Konunun var olduğu bir olayı yokluk senaryosunun kanıtı gibi kullanmak; bölge/dönem uyumsuz aktörleri aynı cümlede saymak; kesin hüküm.",
+  "VALIDATION": "Gerçek olay yalnızca 'fikir veren benzer durum' olarak mı çerçevelendi; her aktör o dönemde gerçekten var mıydı?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "varsayımsal",
+    "kontrafaktüel",
+    "olmasaydı"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ID": "EVO_003",
+  "NAME": "DATA_GATED_ADAPTATION",
+  "CATEGORY": "ADAPTIVE_EVOLUTION",
+  "PURPOSE": "Yalnızca gerçek veriyle mekanizmayı uyarlamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Gerçek izleyici performans verisi sağlandıysa.",
+  "MECHANISM": [
+    "VERI",
+    "ORUNTU",
+    "VARSAYIM",
+    "DEGISIKLIK",
+    "TEST",
+    "DOGRULAMA"
+  ],
+  "EXPECTED_OUTPUT": "Mekanizma ve mimarilerin konuya göre yeniden kurulması.",
+  "COMPATIBLE_MECHANISMS": [
+    "EVO_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Veri olmadan performans puanı veya başarı iddiası üretmek; korelasyonu nedensellik saymak.",
+  "VALIDATION": "Gerçek veri sağlandı mı? Yoksa mekanizma etkinleştirilmez.",
+  "NATURALNESS_CONSTRAINT": "Evrim katı kuralları değiştirmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "performans",
+    "veri",
+    "uyarlama"
+  ]
+}

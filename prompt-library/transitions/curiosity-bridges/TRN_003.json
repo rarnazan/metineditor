@@ -1,0 +1,28 @@
+{
+  "ID": "TRN_003",
+  "NAME": "BRIDGE_ANSWER_TO_NEXT_QUESTION",
+  "CATEGORY": "TRANSITIONS",
+  "PURPOSE": "Bir cevaptan bir sonraki soruya doğal köprü.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Bir mikro boşluk kapanırken yenisi açılıyorsa.",
+  "MECHANISM": [
+    "CEVAP_KAPAT",
+    "DOGAL_SONUC",
+    "YENI_SORU"
+  ],
+  "EXPECTED_OUTPUT": "Bilgiden bilgiye mekanik olmayan geçiş.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_005",
+    "SIN_005"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Köprünün 'Peki...?' kalıbına dönüşmesi.",
+  "VALIDATION": "Yeni soru önceki bilginin doğal sonucu mu?",
+  "NATURALNESS_CONSTRAINT": "Geçiş cümlesi kendi başına dikkat çekmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "köprü",
+    "geçiş"
+  ]
+}

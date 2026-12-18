@@ -1,0 +1,29 @@
+{
+  "ID": "CUR_004",
+  "NAME": "CLUE_TO_DISCOVERY",
+  "CATEGORY": "CURIOSITY_GAP",
+  "PURPOSE": "İpucundan keşfe giden yolu kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda ipuçlarıyla ilerleyen bir keşif süreci varsa.",
+  "MECHANISM": [
+    "BEKLENTI",
+    "IPUCU",
+    "KESIF"
+  ],
+  "EXPECTED_OUTPUT": "Doğal merak ve her boşluk için planlanmış tamamlanma.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_004",
+    "SIN_005",
+    "CMP_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "İpucunun keşfi önceden ele vermesi veya hiç ilgisiz olması.",
+  "VALIDATION": "İpucu izleyiciye tahmin yapabilecek kadar bilgi veriyor mu?",
+  "NATURALNESS_CONSTRAINT": "Merak boşluğu konuyla ilgili ve gerçek olmalı; sahte boşluk üretilmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "ipucu",
+    "keşif"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ID": "CAU_005",
+  "NAME": "KNOWN_UNKNOWN",
+  "CATEGORY": "CAUSAL_RELATIONS",
+  "PURPOSE": "Bilinenden bilinmeyene mantıksal ilerleme.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Anlatı bir sonuca çıkarım yapıyorsa.",
+  "MECHANISM": [
+    "BILINEN",
+    "BILINMEYEN"
+  ],
+  "EXPECTED_OUTPUT": "Cümleler/adımlar arasında açık ve doğru bağıntı.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_002",
+    "ARC_006"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Bilinmeyeni bilinen gibi sunmak.",
+  "VALIDATION": "Çıkarım gerçek ile varsayımı ayırıyor mu?",
+  "NATURALNESS_CONSTRAINT": "Bağıntı bağlaçla zorlanmaz; bilginin sırası zaten ilişkiyi taşır.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "mantık",
+    "çıkarım"
+  ]
+}

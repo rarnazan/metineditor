@@ -1,0 +1,29 @@
+{
+  "ID": "ARC_003",
+  "NAME": "GEOGRAPHY_LOCATION_CONDITION",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Coğrafi anlatıyı konum-koşul-neden-etki ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu bir yer, bölge veya coğrafi olgu ise.",
+  "MECHANISM": [
+    "KONUM",
+    "KOSUL",
+    "NEDEN",
+    "ETKI"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "CAU_004",
+    "SIN_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Konumun nedenle ilişkisiz anlatılması.",
+  "VALIDATION": "Koşul etkiyi gerçekten açıklıyor mu?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "coğrafya",
+    "konum"
+  ]
+}

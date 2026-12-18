@@ -1,0 +1,965 @@
+{
+  "note": "Yapısal doğrulama gerçek performans doğrulaması değildir. performance_tested=false: gerçek izleyici verisiyle sınanmadı.",
+  "count": 46,
+  "mechanisms": [
+    {
+      "id": "ARC_001",
+      "path": "narrative-architecture/history/ARC_001.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "HISTORY_EVENT_DECISION_REASON_RESULT",
+      "keywords": [
+        "tarih",
+        "olay",
+        "karar"
+      ],
+      "activation": "Konu tarihsel bir olay veya süreç ise.",
+      "depends_on": [
+        "SIN_006",
+        "CAU_001",
+        "CAU_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_002",
+      "path": "narrative-architecture/science/ARC_002.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "SCIENCE_OBSERVATION_MECHANISM",
+      "keywords": [
+        "bilim",
+        "mekanizma"
+      ],
+      "activation": "Konu bilimsel bir olgu veya mekanizma ise.",
+      "depends_on": [
+        "SIN_007",
+        "CUR_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_003",
+      "path": "narrative-architecture/geography/ARC_003.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "GEOGRAPHY_LOCATION_CONDITION",
+      "keywords": [
+        "coğrafya",
+        "konum"
+      ],
+      "activation": "Konu bir yer, bölge veya coğrafi olgu ise.",
+      "depends_on": [
+        "CAU_004",
+        "SIN_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_004",
+      "path": "narrative-architecture/technology/ARC_004.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "TECHNOLOGY_PROBLEM_SOLUTION",
+      "keywords": [
+        "teknoloji",
+        "çözüm"
+      ],
+      "activation": "Konu bir teknoloji veya mühendislik çözümü ise.",
+      "depends_on": [
+        "SIN_007",
+        "CAU_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_005",
+      "path": "narrative-architecture/economy/ARC_005.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "ECONOMY_INCENTIVE_CHAIN",
+      "keywords": [
+        "ekonomi",
+        "teşvik"
+      ],
+      "activation": "Konu bir ekonomik olay veya davranış ise.",
+      "depends_on": [
+        "CAU_002",
+        "SIN_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_006",
+      "path": "narrative-architecture/mystery/ARC_006.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "MYSTERY_CLUE_UNCERTAINTY",
+      "keywords": [
+        "gizem",
+        "belirsizlik"
+      ],
+      "activation": "Konunun kesin cevabı yoksa.",
+      "depends_on": [
+        "CUR_002",
+        "CUR_004"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_007",
+      "path": "narrative-architecture/hypothetical/ARC_007.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "HYPOTHETICAL_CONDITION_CHAIN",
+      "keywords": [
+        "varsayımsal",
+        "kontrafaktüel",
+        "olmasaydı"
+      ],
+      "activation": "Konu 'olmasaydı / olsaydı' türünde bir senaryo ise.",
+      "depends_on": [
+        "CUR_002",
+        "HOOK_004",
+        "CMP_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "ARC_008",
+      "path": "narrative-architecture/hybrid/ARC_008.json",
+      "category": "NARRATIVE_ARCHITECTURE",
+      "name": "HYBRID_ARCHITECTURE",
+      "keywords": [
+        "hibrit",
+        "birleşik"
+      ],
+      "activation": "Konu tek bir mimariye sığmıyorsa.",
+      "depends_on": [
+        "EVO_001",
+        "EVO_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CAU_001",
+      "path": "causal-relations/cause-effect/CAU_001.json",
+      "category": "CAUSAL_RELATIONS",
+      "name": "CAUSE_EFFECT",
+      "keywords": [
+        "neden",
+        "sonuç"
+      ],
+      "activation": "Anlatı adımı bir sonucu açıklıyorsa.",
+      "depends_on": [
+        "ARC_001",
+        "SIN_005"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CAU_002",
+      "path": "causal-relations/condition-result/CAU_002.json",
+      "category": "CAUSAL_RELATIONS",
+      "name": "CONDITION_RESULT",
+      "keywords": [
+        "koşul",
+        "etki"
+      ],
+      "activation": "Anlatı 'şu olursa şu olur' türündeyse.",
+      "depends_on": [
+        "ARC_005",
+        "ARC_007"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CAU_003",
+      "path": "causal-relations/temporal/CAU_003.json",
+      "category": "CAUSAL_RELATIONS",
+      "name": "BEFORE_AFTER",
+      "keywords": [
+        "zaman",
+        "sıra"
+      ],
+      "activation": "Olaylar kronolojik bağ taşıyorsa.",
+      "depends_on": [
+        "ARC_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CAU_004",
+      "path": "causal-relations/spatial/CAU_004.json",
+      "category": "CAUSAL_RELATIONS",
+      "name": "PART_WHOLE",
+      "keywords": [
+        "parça",
+        "bütün",
+        "bölge"
+      ],
+      "activation": "Anlatı bir bütünden bölgelere veya parçalara iniyorsa.",
+      "depends_on": [
+        "ARC_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CAU_005",
+      "path": "causal-relations/logical/CAU_005.json",
+      "category": "CAUSAL_RELATIONS",
+      "name": "KNOWN_UNKNOWN",
+      "keywords": [
+        "mantık",
+        "çıkarım"
+      ],
+      "activation": "Anlatı bir sonuca çıkarım yapıyorsa.",
+      "depends_on": [
+        "CUR_002",
+        "ARC_006"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CMP_001",
+      "path": "completion-loops/micro-completion/CMP_001.json",
+      "category": "COMPLETION_LOOPS",
+      "name": "MICRO_COMPLETION",
+      "keywords": [
+        "mikro",
+        "kapanış"
+      ],
+      "activation": "Anlatıda ara bir soru açıldıysa.",
+      "depends_on": [
+        "CUR_001",
+        "CUR_004"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CMP_002",
+      "path": "completion-loops/macro-completion/CMP_002.json",
+      "category": "COMPLETION_LOOPS",
+      "name": "MACRO_COMPLETION",
+      "keywords": [
+        "final",
+        "ana soru",
+        "vaat"
+      ],
+      "activation": "Her metinde zorunlu.",
+      "depends_on": [
+        "CUR_002",
+        "CMP_004"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CMP_003",
+      "path": "completion-loops/partial-answer/CMP_003.json",
+      "category": "COMPLETION_LOOPS",
+      "name": "PARTIAL_ANSWER_REAL_INFO",
+      "keywords": [
+        "kısmi cevap"
+      ],
+      "activation": "Cevap birden fazla adımda veriliyorsa.",
+      "depends_on": [
+        "CUR_005",
+        "CMP_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CMP_004",
+      "path": "completion-loops/nested-completion/CMP_004.json",
+      "category": "COMPLETION_LOOPS",
+      "name": "NESTED_COMPLETION_TRACKER",
+      "keywords": [
+        "izleme",
+        "çizelge"
+      ],
+      "activation": "Birden fazla mikro boşluk açıldıysa.",
+      "depends_on": [
+        "CUR_005",
+        "CMP_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CUR_001",
+      "path": "curiosity-gap/prediction/CUR_001.json",
+      "category": "CURIOSITY_GAP",
+      "name": "PREDICTION_CONTRADICTION",
+      "keywords": [
+        "tahmin",
+        "beklenti",
+        "çelişki"
+      ],
+      "activation": "Konu gerçek bir beklenti-gerçeklik farkı içeriyorsa.",
+      "depends_on": [
+        "SIN_001",
+        "CMP_001",
+        "HOOK_001"
+      ],
+      "conflicts_with": [
+        "CUR_002"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CUR_002",
+      "path": "curiosity-gap/uncertainty/CUR_002.json",
+      "category": "CURIOSITY_GAP",
+      "name": "HONEST_UNCERTAINTY_GAP",
+      "keywords": [
+        "belirsizlik",
+        "varsayımsal",
+        "bilinmeyen"
+      ],
+      "activation": "Konu varsayımsal, gizemli veya cevabı bilinmeyen bir soru içeriyorsa.",
+      "depends_on": [
+        "ARC_006",
+        "ARC_007",
+        "CMP_002"
+      ],
+      "conflicts_with": [
+        "CUR_001"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CUR_003",
+      "path": "curiosity-gap/contradiction/CUR_003.json",
+      "category": "CURIOSITY_GAP",
+      "name": "VERIFIED_CONTRADICTION",
+      "keywords": [
+        "çelişki",
+        "paradoks"
+      ],
+      "activation": "Konuda birbiriyle çelişir görünen iki doğrulanmış olgu varsa.",
+      "depends_on": [
+        "SIN_006",
+        "CMP_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CUR_004",
+      "path": "curiosity-gap/discovery/CUR_004.json",
+      "category": "CURIOSITY_GAP",
+      "name": "CLUE_TO_DISCOVERY",
+      "keywords": [
+        "ipucu",
+        "keşif"
+      ],
+      "activation": "Konuda ipuçlarıyla ilerleyen bir keşif süreci varsa.",
+      "depends_on": [
+        "SIN_004",
+        "SIN_005",
+        "CMP_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "CUR_005",
+      "path": "curiosity-gap/nested-loops/CUR_005.json",
+      "category": "CURIOSITY_GAP",
+      "name": "NESTED_CURIOSITY_LOOP",
+      "keywords": [
+        "iç içe",
+        "döngü",
+        "mikro"
+      ],
+      "activation": "Anlatı 50–90 sn içinde birden fazla alt soru taşıyorsa.",
+      "depends_on": [
+        "CMP_004",
+        "TRN_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "EVO_001",
+      "path": "adaptive-evolution/mechanism-combination/EVO_001.json",
+      "category": "ADAPTIVE_EVOLUTION",
+      "name": "COMBINE_COMPATIBLE_MECHANISMS",
+      "keywords": [
+        "birleştir",
+        "hibrit"
+      ],
+      "activation": "Tek mekanizma konuya yetmiyorsa.",
+      "depends_on": [
+        "ARC_008",
+        "EVO_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "EVO_002",
+      "path": "adaptive-evolution/architecture-generation/EVO_002.json",
+      "category": "ADAPTIVE_EVOLUTION",
+      "name": "GENERATE_TOPIC_ARCHITECTURE",
+      "keywords": [
+        "mimari",
+        "yeni"
+      ],
+      "activation": "Mevcut mimariler konuya uymuyorsa.",
+      "depends_on": [
+        "ARC_008",
+        "EVO_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "EVO_003",
+      "path": "adaptive-evolution/performance-adaptation/EVO_003.json",
+      "category": "ADAPTIVE_EVOLUTION",
+      "name": "DATA_GATED_ADAPTATION",
+      "keywords": [
+        "performans",
+        "veri",
+        "uyarlama"
+      ],
+      "activation": "Gerçek izleyici performans verisi sağlandıysa.",
+      "depends_on": [
+        "EVO_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "HOOK_001",
+      "path": "attention-hooks/assumption/HOOK_001.json",
+      "category": "ATTENTION_HOOKS",
+      "name": "OPENING_ASSUMPTION_HOOK",
+      "keywords": [
+        "açılış",
+        "varsayım"
+      ],
+      "activation": "Konunun yaygın bir yanlış varsayımı varsa.",
+      "depends_on": [
+        "SIN_001",
+        "CUR_001"
+      ],
+      "conflicts_with": [
+        "HOOK_003"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "HOOK_002",
+      "path": "attention-hooks/contrast/HOOK_002.json",
+      "category": "ATTENTION_HOOKS",
+      "name": "OPENING_CONTRAST_HOOK",
+      "keywords": [
+        "açılış",
+        "karşıtlık"
+      ],
+      "activation": "Konuda belirgin bir fark varsa.",
+      "depends_on": [
+        "SIN_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "HOOK_003",
+      "path": "attention-hooks/unexpected-fact/HOOK_003.json",
+      "category": "ATTENTION_HOOKS",
+      "name": "OPENING_VERIFIED_UNEXPECTED_FACT",
+      "keywords": [
+        "açılış",
+        "şaşırtıcı olgu"
+      ],
+      "activation": "Konunun doğrulanmış, şaşırtıcı bir olgusu varsa.",
+      "depends_on": [
+        "CUR_003",
+        "SIN_004"
+      ],
+      "conflicts_with": [
+        "HOOK_001"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "HOOK_004",
+      "path": "attention-hooks/scenario/HOOK_004.json",
+      "category": "ATTENTION_HOOKS",
+      "name": "OPENING_SCENARIO_QUESTION",
+      "keywords": [
+        "açılış",
+        "senaryo"
+      ],
+      "activation": "Konu varsayımsal senaryo ise.",
+      "depends_on": [
+        "ARC_007",
+        "CUR_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "NAT_001",
+      "path": "natural-language/conversational/NAT_001.json",
+      "category": "NATURAL_LANGUAGE",
+      "name": "SPOKEN_REGISTER",
+      "keywords": [
+        "konuşma dili",
+        "sade"
+      ],
+      "activation": "Taslakta resmî, ek yığılmış veya yazı dili cümleler varsa.",
+      "depends_on": [
+        "NAT_002",
+        "RHY_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "NAT_002",
+      "path": "natural-language/sentence-variation/NAT_002.json",
+      "category": "NATURAL_LANGUAGE",
+      "name": "SENTENCE_LENGTH_VARIATION",
+      "keywords": [
+        "ritim",
+        "uzunluk"
+      ],
+      "activation": "Art arda aynı uzunlukta cümleler varsa.",
+      "depends_on": [
+        "NAT_001",
+        "RHY_001",
+        "RHY_002"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "NAT_003",
+      "path": "natural-language/anti-template/NAT_003.json",
+      "category": "NATURAL_LANGUAGE",
+      "name": "ANTI_TEMPLATE_SCAN",
+      "keywords": [
+        "kalıp",
+        "şablon",
+        "yasak"
+      ],
+      "activation": "Her taslakta zorunlu tarama.",
+      "depends_on": [
+        "NAT_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "NAT_004",
+      "path": "natural-language/human-rhythm/NAT_004.json",
+      "category": "NATURAL_LANGUAGE",
+      "name": "HUMAN_BREATH_RHYTHM",
+      "keywords": [
+        "nefes",
+        "seslendirme"
+      ],
+      "activation": "Seslendirmesi zor, ek yığılmış veya noktalı virgüllü cümleler varsa.",
+      "depends_on": [
+        "RHY_003",
+        "NAT_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "RHY_001",
+      "path": "rhythm-and-pacing/acceleration/RHY_001.json",
+      "category": "RHYTHM_AND_PACING",
+      "name": "SHORT_SENTENCE_ACCELERATION",
+      "keywords": [
+        "hız",
+        "tempo"
+      ],
+      "activation": "Keşif veya çatışma anlarında.",
+      "depends_on": [
+        "NAT_002"
+      ],
+      "conflicts_with": [
+        "RHY_002"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "RHY_002",
+      "path": "rhythm-and-pacing/deceleration/RHY_002.json",
+      "category": "RHYTHM_AND_PACING",
+      "name": "LONG_SENTENCE_DECELERATION",
+      "keywords": [
+        "yavaşlama",
+        "açıklama"
+      ],
+      "activation": "Karmaşık mekanizma açıklanırken.",
+      "depends_on": [
+        "NAT_002",
+        "NAT_004"
+      ],
+      "conflicts_with": [
+        "RHY_001"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "RHY_003",
+      "path": "rhythm-and-pacing/breathing-space/RHY_003.json",
+      "category": "RHYTHM_AND_PACING",
+      "name": "BREATHING_SPACE_PLACEMENT",
+      "keywords": [
+        "nefes alanı",
+        "duraklama"
+      ],
+      "activation": "Beş veya daha fazla ardışık bilgi cümlesi varsa.",
+      "depends_on": [
+        "NAT_001",
+        "NAT_004"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_001",
+      "path": "seven-deadly-sins/pride/SIN_001.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "PRIDE_ASSUMPTION_CHALLENGE",
+      "keywords": [
+        "varsayım",
+        "yanılgı",
+        "tahmin",
+        "ters köşe"
+      ],
+      "activation": "Konuda yaygın, ancak doğrulanabilir biçimde eksik veya yanlış bir varsayım varsa.",
+      "depends_on": [
+        "CUR_001",
+        "CMP_001",
+        "HOOK_001"
+      ],
+      "conflicts_with": [
+        "SIN_002"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_002",
+      "path": "seven-deadly-sins/envy/SIN_002.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "ENVY_NATURAL_COMPARISON",
+      "keywords": [
+        "karşılaştırma",
+        "fark",
+        "neden"
+      ],
+      "activation": "Konuda ölçülebilir veya gözlenebilir iki durum ve nedeni açıklanabilir bir fark varsa.",
+      "depends_on": [
+        "CAU_001",
+        "CMP_002"
+      ],
+      "conflicts_with": [
+        "SIN_001"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_003",
+      "path": "seven-deadly-sins/lust/SIN_003.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "LUST_OUTCOME_PULL",
+      "keywords": [
+        "sonuç",
+        "arzu",
+        "nasıl"
+      ],
+      "activation": "Konunun izleyiciye çekici, somut ve doğru bir sonucu varsa.",
+      "depends_on": [
+        "CUR_004",
+        "CMP_002"
+      ],
+      "conflicts_with": [
+        "SIN_006"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_004",
+      "path": "seven-deadly-sins/greed/SIN_004.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "GREED_KNOWLEDGE_VALUE",
+      "keywords": [
+        "keşif",
+        "bilgi",
+        "değer"
+      ],
+      "activation": "Konuda her bilginin bir sonrakini anlamlı kıldığı bir keşif sırası varsa.",
+      "depends_on": [
+        "SIN_005",
+        "CUR_004"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_005",
+      "path": "seven-deadly-sins/gluttony/SIN_005.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "GLUTTONY_DISCOVERY_CHAIN",
+      "keywords": [
+        "zincir",
+        "ilerleme",
+        "keşif"
+      ],
+      "activation": "Konuda her keşfin sonucu bir sonraki keşfin nedeni olabiliyorsa.",
+      "depends_on": [
+        "SIN_004",
+        "CAU_001",
+        "TRN_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_006",
+      "path": "seven-deadly-sins/wrath/SIN_006.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "WRATH_REAL_CONFLICT",
+      "keywords": [
+        "çatışma",
+        "engel",
+        "çelişki"
+      ],
+      "activation": "Konuda belgelenmiş bir çatışma, çelişki veya engel varsa.",
+      "depends_on": [
+        "CUR_003",
+        "ARC_001"
+      ],
+      "conflicts_with": [
+        "SIN_003"
+      ],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "SIN_007",
+      "path": "seven-deadly-sins/sloth/SIN_007.json",
+      "category": "SEVEN_DEADLY_SINS",
+      "name": "SLOTH_COGNITIVE_LOAD_REDUCTION",
+      "keywords": [
+        "sadeleştir",
+        "mekanizma",
+        "örnek"
+      ],
+      "activation": "Konunun mekanizması izleyici için karmaşıksa.",
+      "depends_on": [
+        "ARC_002",
+        "ARC_004",
+        "CAU_001"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "TRN_001",
+      "path": "transitions/information-flow/TRN_001.json",
+      "category": "TRANSITIONS",
+      "name": "NEW_FACT_ANSWERS_PREVIOUS",
+      "keywords": [
+        "geçiş",
+        "bilgi akışı"
+      ],
+      "activation": "Her bilgi geçişinde.",
+      "depends_on": [
+        "CAU_001",
+        "CUR_005"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "TRN_002",
+      "path": "transitions/sentence-relations/TRN_002.json",
+      "category": "TRANSITIONS",
+      "name": "RELATION_CHECK",
+      "keywords": [
+        "cümle",
+        "bağıntı"
+      ],
+      "activation": "Taslak denetiminde.",
+      "depends_on": [
+        "CAU_001",
+        "NAT_003"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    },
+    {
+      "id": "TRN_003",
+      "path": "transitions/curiosity-bridges/TRN_003.json",
+      "category": "TRANSITIONS",
+      "name": "BRIDGE_ANSWER_TO_NEXT_QUESTION",
+      "keywords": [
+        "köprü",
+        "geçiş"
+      ],
+      "activation": "Bir mikro boşluk kapanırken yenisi açılıyorsa.",
+      "depends_on": [
+        "CUR_005",
+        "SIN_005"
+      ],
+      "conflicts_with": [],
+      "version": "1.0",
+      "status": "VALIDATED",
+      "validation": "STRUCTURAL_PASS",
+      "performance_tested": false
+    }
+  ]
+}

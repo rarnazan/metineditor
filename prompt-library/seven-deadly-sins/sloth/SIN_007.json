@@ -1,0 +1,30 @@
+{
+  "ID": "SIN_007",
+  "NAME": "SLOTH_COGNITIVE_LOAD_REDUCTION",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "Karmaşık mekanizmayı bilişsel yükü azaltarak anlatmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konunun mekanizması izleyici için karmaşıksa.",
+  "MECHANISM": [
+    "KARMASIK_BILGI",
+    "TEK_FIKIR",
+    "SOMUT_ORNEK"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_002",
+    "ARC_004",
+    "CAU_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sadeleştirirken yanlışlığa kaymak.",
+  "VALIDATION": "Sadeleşmiş anlatım bilimsel/olgusal olarak hâlâ doğru mu?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "sadeleştir",
+    "mekanizma",
+    "örnek"
+  ]
+}

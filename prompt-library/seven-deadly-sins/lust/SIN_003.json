@@ -1,0 +1,31 @@
+{
+  "ID": "SIN_003",
+  "NAME": "LUST_OUTCOME_PULL",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "Ulaşılmak istenen sonucu gösterip nasıl ulaşıldığını merak ettirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konunun izleyiciye çekici, somut ve doğru bir sonucu varsa.",
+  "MECHANISM": [
+    "SONUCU_GOSTER",
+    "YOL_BILINMIYOR",
+    "MEKANIZMA"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_004",
+    "CMP_002"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "SIN_006"
+  ],
+  "FAILURE_CONDITION": "Abartılı vaat; sonucun gerçekte vaat edilenden küçük çıkması.",
+  "VALIDATION": "Vaat edilen sonuç metinde tam karşılandı mı?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "sonuç",
+    "arzu",
+    "nasıl"
+  ]
+}

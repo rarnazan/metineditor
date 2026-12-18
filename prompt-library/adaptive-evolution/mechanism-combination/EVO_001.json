@@ -1,0 +1,29 @@
+{
+  "ID": "EVO_001",
+  "NAME": "COMBINE_COMPATIBLE_MECHANISMS",
+  "CATEGORY": "ADAPTIVE_EVOLUTION",
+  "PURPOSE": "Uyumlu mekanizmaları yeni bir mekanizmada birleştirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Tek mekanizma konuya yetmiyorsa.",
+  "MECHANISM": [
+    "UYUMLULUK_KONTROLU",
+    "BIRLESIM",
+    "YENI_MEKANIZMA_TASLAGI",
+    "STRUKTUREL_DENETIM"
+  ],
+  "EXPECTED_OUTPUT": "Mekanizma ve mimarilerin konuya göre yeniden kurulması.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_008",
+    "EVO_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Çakışan mekanizmaları birleştirmek.",
+  "VALIDATION": "Birleşimde CONFLICTING_MECHANISMS çakışması var mı?",
+  "NATURALNESS_CONSTRAINT": "Evrim katı kuralları değiştirmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "birleştir",
+    "hibrit"
+  ]
+}

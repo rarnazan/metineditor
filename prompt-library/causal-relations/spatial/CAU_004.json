@@ -1,0 +1,27 @@
+{
+  "ID": "CAU_004",
+  "NAME": "PART_WHOLE",
+  "CATEGORY": "CAUSAL_RELATIONS",
+  "PURPOSE": "Parça-bütün ilişkisi.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Anlatı bir bütünden bölgelere veya parçalara iniyorsa.",
+  "MECHANISM": [
+    "PARCA",
+    "BUTUN"
+  ],
+  "EXPECTED_OUTPUT": "Cümleler/adımlar arasında açık ve doğru bağıntı.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Parçaların bütünle ilgisiz sıralanması.",
+  "VALIDATION": "Her parça bütüne hizmet ediyor mu?",
+  "NATURALNESS_CONSTRAINT": "Bağıntı bağlaçla zorlanmaz; bilginin sırası zaten ilişkiyi taşır.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "parça",
+    "bütün",
+    "bölge"
+  ]
+}

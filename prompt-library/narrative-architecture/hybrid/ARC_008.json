@@ -1,0 +1,28 @@
+{
+  "ID": "ARC_008",
+  "NAME": "HYBRID_ARCHITECTURE",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Birden fazla mimariyi konuya göre birleştirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu tek bir mimariye sığmıyorsa.",
+  "MECHANISM": [
+    "MIMARI_SEC",
+    "BIRLESIM_NOKTASI_BELIRLE",
+    "TEK_NEDENSEL_AKIS"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "EVO_001",
+    "EVO_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sabit şablon dayatmak veya akışı parçalamak.",
+  "VALIDATION": "Birleşik yapı tek bir nedensel akış mı?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "hibrit",
+    "birleşik"
+  ]
+}

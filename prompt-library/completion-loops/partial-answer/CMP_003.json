@@ -1,0 +1,27 @@
+{
+  "ID": "CMP_003",
+  "NAME": "PARTIAL_ANSWER_REAL_INFO",
+  "CATEGORY": "COMPLETION_LOOPS",
+  "PURPOSE": "Kısmi cevabın gerçek bilgi taşımasını sağlamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Cevap birden fazla adımda veriliyorsa.",
+  "MECHANISM": [
+    "KISMI_CEVAP",
+    "GERCEK_YENI_BILGI",
+    "DAHA_YAKIN_SORU"
+  ],
+  "EXPECTED_OUTPUT": "Açılan boşluğun gerçek bilgiyle kapanması ve tatmin.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_005",
+    "CMP_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Kısmi cevabın boş oyalama olması.",
+  "VALIDATION": "Kısmi cevap yeni bir olgu ekliyor mu?",
+  "NATURALNESS_CONSTRAINT": "Kapanış anlatıyı ilerletmeli; yapay yarım bırakma yapılmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "kısmi cevap"
+  ]
+}

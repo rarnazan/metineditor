@@ -1,0 +1,28 @@
+{
+  "ID": "NAT_001",
+  "NAME": "SPOKEN_REGISTER",
+  "CATEGORY": "NATURAL_LANGUAGE",
+  "PURPOSE": "Yazı dilini konuşma diline çevirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Taslakta resmî, ek yığılmış veya yazı dili cümleler varsa.",
+  "MECHANISM": [
+    "YAZI_DILI_TESPITI",
+    "SOMUT_FIIL",
+    "KISA_YAPI"
+  ],
+  "EXPECTED_OUTPUT": "İnsan konuşması gibi duyulan, şablon hissi taşımayan metin.",
+  "COMPATIBLE_MECHANISMS": [
+    "NAT_002",
+    "RHY_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Gündelik kelimeler adına bilgiyi bozmak.",
+  "VALIDATION": "Cümle sesli okunduğunda takılıyor mu?",
+  "NATURALNESS_CONSTRAINT": "Mekanizma metne iz bırakmaz; yalnızca ses ve ritmi düzeltir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "konuşma dili",
+    "sade"
+  ]
+}

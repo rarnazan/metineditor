@@ -1,0 +1,29 @@
+{
+  "ID": "NAT_002",
+  "NAME": "SENTENCE_LENGTH_VARIATION",
+  "CATEGORY": "NATURAL_LANGUAGE",
+  "PURPOSE": "Cümle uzunluklarını çeşitlendirmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Art arda aynı uzunlukta cümleler varsa.",
+  "MECHANISM": [
+    "UZUNLUK_ANALIZI",
+    "KISA_VURGU",
+    "UZUN_ACIKLAMA"
+  ],
+  "EXPECTED_OUTPUT": "İnsan konuşması gibi duyulan, şablon hissi taşımayan metin.",
+  "COMPATIBLE_MECHANISMS": [
+    "NAT_001",
+    "RHY_001",
+    "RHY_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Rastgele kısaltma ile anlamı bölmek.",
+  "VALIDATION": "Ardışık üç cümle benzer uzunlukta mı?",
+  "NATURALNESS_CONSTRAINT": "Mekanizma metne iz bırakmaz; yalnızca ses ve ritmi düzeltir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "ritim",
+    "uzunluk"
+  ]
+}

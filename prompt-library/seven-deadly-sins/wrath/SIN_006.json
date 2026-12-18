@@ -1,0 +1,31 @@
+{
+  "ID": "SIN_006",
+  "NAME": "WRATH_REAL_CONFLICT",
+  "CATEGORY": "SEVEN_DEADLY_SINS",
+  "PURPOSE": "Gerçek çelişki ve engeli nedeniyle birlikte göstermek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konuda belgelenmiş bir çatışma, çelişki veya engel varsa.",
+  "MECHANISM": [
+    "CELISKI",
+    "ENGEL",
+    "NEDEN"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal olarak desteklediği gizli psikolojik tetikleyici etkisi.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_003",
+    "ARC_001"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "SIN_003"
+  ],
+  "FAILURE_CONDITION": "Sahte öfke, aşağılama veya korku üretmek.",
+  "VALIDATION": "Çatışma kaynaklı ve tarafsız anlatıldı mı?",
+  "NATURALNESS_CONSTRAINT": "Tetikleyici metinde adıyla anılmaz; yalnızca anlatının doğal sonucu olarak hissedilir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "çatışma",
+    "engel",
+    "çelişki"
+  ]
+}

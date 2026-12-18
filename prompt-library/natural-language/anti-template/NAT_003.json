@@ -1,0 +1,28 @@
+{
+  "ID": "NAT_003",
+  "NAME": "ANTI_TEMPLATE_SCAN",
+  "CATEGORY": "NATURAL_LANGUAGE",
+  "PURPOSE": "Şablon kalıplarını tespit edip kaldırmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Her taslakta zorunlu tarama.",
+  "MECHANISM": [
+    "KALIP_TARAMA",
+    "KALDIR_VEYA_YENIDEN_YAZ",
+    "DOGALLIK_TESTI"
+  ],
+  "EXPECTED_OUTPUT": "İnsan konuşması gibi duyulan, şablon hissi taşımayan metin.",
+  "COMPATIBLE_MECHANISMS": [
+    "NAT_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Yasak kalıbın eşanlamlısını bırakmak ('Anadolu'dan başlayalım', art arda 'Peki...?', 'X değil, Y').",
+  "VALIDATION": "Yasak kalıp listesi ve rehberlik/geçiş kalıpları temiz mi?",
+  "NATURALNESS_CONSTRAINT": "Mekanizma metne iz bırakmaz; yalnızca ses ve ritmi düzeltir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "kalıp",
+    "şablon",
+    "yasak"
+  ]
+}

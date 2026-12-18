@@ -1,0 +1,31 @@
+{
+  "ID": "ARC_001",
+  "NAME": "HISTORY_EVENT_DECISION_REASON_RESULT",
+  "CATEGORY": "NARRATIVE_ARCHITECTURE",
+  "PURPOSE": "Tarihsel anlatıyı olay-karar-neden-sonuç ile kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu tarihsel bir olay veya süreç ise.",
+  "MECHANISM": [
+    "OLAY",
+    "KARAR",
+    "NEDEN",
+    "SONUC"
+  ],
+  "EXPECTED_OUTPUT": "Konunun doğal nedenselliğine uyan anlatı iskeleti.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_006",
+    "CAU_001",
+    "CAU_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Tek nedenli indirgeme.",
+  "VALIDATION": "Neden-sonuç tek bir faktöre indirgendi mi?",
+  "NATURALNESS_CONSTRAINT": "İskelet dışarıdan fark edilmez; sabit şablon olarak uygulanmaz.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "tarih",
+    "olay",
+    "karar"
+  ]
+}

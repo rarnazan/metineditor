@@ -1,0 +1,27 @@
+{
+  "ID": "RHY_001",
+  "NAME": "SHORT_SENTENCE_ACCELERATION",
+  "CATEGORY": "RHYTHM_AND_PACING",
+  "PURPOSE": "Kısa cümlelerle tempoyu artırmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Keşif veya çatışma anlarında.",
+  "MECHANISM": [
+    "KISA_CUMLE_DIZISI"
+  ],
+  "EXPECTED_OUTPUT": "Seslendirmeye uygun tempo ve nefes alanı.",
+  "COMPATIBLE_MECHANISMS": [
+    "NAT_002"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "RHY_002"
+  ],
+  "FAILURE_CONDITION": "Üst üste fazla kısa cümleyle kesik anlatım.",
+  "VALIDATION": "Ardışık kısa cümle sayısı üçü geçti mi?",
+  "NATURALNESS_CONSTRAINT": "Ritim ayarı içerik eklemez, yalnızca düzen verir.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "hız",
+    "tempo"
+  ]
+}

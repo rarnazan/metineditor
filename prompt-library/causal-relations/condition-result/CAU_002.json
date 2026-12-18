@@ -1,0 +1,27 @@
+{
+  "ID": "CAU_002",
+  "NAME": "CONDITION_RESULT",
+  "CATEGORY": "CAUSAL_RELATIONS",
+  "PURPOSE": "Koşuldan etkiye bağ.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Anlatı 'şu olursa şu olur' türündeyse.",
+  "MECHANISM": [
+    "KOSUL",
+    "ETKI"
+  ],
+  "EXPECTED_OUTPUT": "Cümleler/adımlar arasında açık ve doğru bağıntı.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_005",
+    "ARC_007"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Koşulun etkiyi yeterince açıklamaması.",
+  "VALIDATION": "Etki koşuldan sonra mı, ondan dolayı mı?",
+  "NATURALNESS_CONSTRAINT": "Bağıntı bağlaçla zorlanmaz; bilginin sırası zaten ilişkiyi taşır.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "koşul",
+    "etki"
+  ]
+}

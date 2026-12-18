@@ -1595,3 +1595,15 @@ birleştirir, dönüştürür ve doğrular.
 Katı kurallar değişmez.
 
 Anlatım mimarisi konuya göre evrilir.
+
+## UYGULAMA NOTU (dosya yerleşimi)
+
+Bu bölüm kural değil, §16–§43'ün bu repodaki karşılıklarını gösterir.
+
+- AGENT_01–AGENT_18: `.claude/agents/` (Claude Code alt ajanları). AGENT_00 (ORCHESTRATOR) ana oturumdur; alt ajanlar başka alt ajan çağıramaz.
+- Tam akış: `/metin <konu>` (`.claude/commands/metin.md`), §41 algoritmasını uygular.
+- Prompt kütüphanesi: `prompt-library/` (mekanizma başına bir JSON dosyası, `index.json`). Önce indeks okunur, yalnızca ilgili mekanizmalar yüklenir (§30).
+- Araçlar: `scripts/kutuphane.py` (indeks, yapısal doğrulama, arama, kayıt), `scripts/sure_hesapla.py` (süre).
+- Hafıza: `memory/`. Gerçek veri yokken performans alanı yazılmaz (LIB_RULE_010/011).
+- Yaşam döngüsü: yeni mekanizma `DRAFT` olur; `kutuphane.py dogrula --yaz` yapısal denetimden geçeni `VALIDATED` yapar. `PERFORMANCE_TESTED` ve `ACTIVE` yalnızca gerçek izleyici verisiyle verilir (§38).
+- Başlangıç kütüphanesi, §28 hedeflerine zorlanmadan, her alt klasör için bir mekanizma ile kuruldu (§28: kaliteyi miktardan üstün tut).

@@ -1,0 +1,27 @@
+{
+  "ID": "TRN_001",
+  "NAME": "NEW_FACT_ANSWERS_PREVIOUS",
+  "CATEGORY": "TRANSITIONS",
+  "PURPOSE": "Her yeni bilginin önceki soruyu cevaplaması.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Her bilgi geçişinde.",
+  "MECHANISM": [
+    "ONCEKI_SORU",
+    "YENI_BILGI_CEVAPLAR"
+  ],
+  "EXPECTED_OUTPUT": "Bilgiden bilgiye mekanik olmayan geçiş.",
+  "COMPATIBLE_MECHANISMS": [
+    "CAU_001",
+    "CUR_005"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Bağlantısız yeni bilgi eklemek.",
+  "VALIDATION": "Yeni bilgi önceki soruyu cevaplıyor veya yaklaştırıyor mu?",
+  "NATURALNESS_CONSTRAINT": "Geçiş cümlesi kendi başına dikkat çekmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "geçiş",
+    "bilgi akışı"
+  ]
+}

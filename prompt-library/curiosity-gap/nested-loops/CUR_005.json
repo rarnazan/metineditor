@@ -1,0 +1,32 @@
+{
+  "ID": "CUR_005",
+  "NAME": "NESTED_CURIOSITY_LOOP",
+  "CATEGORY": "CURIOSITY_GAP",
+  "PURPOSE": "Ana boşluk içinde mikro boşlukları açıp kapatmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Anlatı 50–90 sn içinde birden fazla alt soru taşıyorsa.",
+  "MECHANISM": [
+    "ANA_BOSLUK_AC",
+    "MIKRO_AC",
+    "MIKRO_KAPAT",
+    "YENI_MIKRO_AC",
+    "YENI_MIKRO_KAPAT",
+    "ANA_BOSLUK_KAPAT"
+  ],
+  "EXPECTED_OUTPUT": "Doğal merak ve her boşluk için planlanmış tamamlanma.",
+  "COMPATIBLE_MECHANISMS": [
+    "CMP_004",
+    "TRN_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Aynı anda ikiden fazla açık soru bırakmak.",
+  "VALIDATION": "Aynı anda en fazla iki önemli açık soru var mı?",
+  "NATURALNESS_CONSTRAINT": "Merak boşluğu konuyla ilgili ve gerçek olmalı; sahte boşluk üretilmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "iç içe",
+    "döngü",
+    "mikro"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "HOOK_003",
+  "NAME": "OPENING_VERIFIED_UNEXPECTED_FACT",
+  "CATEGORY": "ATTENTION_HOOKS",
+  "PURPOSE": "İlk cümlede doğrulanmış beklenmedik olguyu vermek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konunun doğrulanmış, şaşırtıcı bir olgusu varsa.",
+  "MECHANISM": [
+    "BEKLENMEDIK_OLGU",
+    "NEDEN_SORUSU"
+  ],
+  "EXPECTED_OUTPUT": "İlk cümlede somut ve konuyla ilgili dikkat.",
+  "COMPATIBLE_MECHANISMS": [
+    "CUR_003",
+    "SIN_004"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "HOOK_001"
+  ],
+  "FAILURE_CONDITION": "Olgunun abartılması veya doğrulanamaması.",
+  "VALIDATION": "Olgu kaynaklı mı?",
+  "NATURALNESS_CONSTRAINT": "Kanca abartı veya yasak kalıp içermez; ilk cümle doğrudan konuya girer.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "açılış",
+    "şaşırtıcı olgu"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ID": "HOOK_004",
+  "NAME": "OPENING_SCENARIO_QUESTION",
+  "CATEGORY": "ATTENTION_HOOKS",
+  "PURPOSE": "İlk cümlede senaryo sorusunu net ve konuya doğrudan bağlı kurmak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konu varsayımsal senaryo ise.",
+  "MECHANISM": [
+    "SENARYO_SORUSU",
+    "KAPSAM_DARALT"
+  ],
+  "EXPECTED_OUTPUT": "İlk cümlede somut ve konuyla ilgili dikkat.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_007",
+    "CUR_002"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sorunun coğrafi/dönemsel kapsamının sonradan daralması (açılışta kapsam şişirilmesi).",
+  "VALIDATION": "Açılıştaki kapsam, kapanıştaki cevabın kapsamıyla aynı mı?",
+  "NATURALNESS_CONSTRAINT": "Kanca abartı veya yasak kalıp içermez; ilk cümle doğrudan konuya girer.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "açılış",
+    "senaryo"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ID": "HOOK_001",
+  "NAME": "OPENING_ASSUMPTION_HOOK",
+  "CATEGORY": "ATTENTION_HOOKS",
+  "PURPOSE": "İlk cümlede varsayımı sınamak.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Konunun yaygın bir yanlış varsayımı varsa.",
+  "MECHANISM": [
+    "VARSAYIM_ONERISI",
+    "DOGRULANMIS_SORU"
+  ],
+  "EXPECTED_OUTPUT": "İlk cümlede somut ve konuyla ilgili dikkat.",
+  "COMPATIBLE_MECHANISMS": [
+    "SIN_001",
+    "CUR_001"
+  ],
+  "CONFLICTING_MECHANISMS": [
+    "HOOK_003"
+  ],
+  "FAILURE_CONDITION": "Yasak kalıpla açılış; konudan kopuk ilk cümle.",
+  "VALIDATION": "İlk cümle doğrudan konuyla ilişkili mi?",
+  "NATURALNESS_CONSTRAINT": "Kanca abartı veya yasak kalıp içermez; ilk cümle doğrudan konuya girer.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "açılış",
+    "varsayım"
+  ]
+}

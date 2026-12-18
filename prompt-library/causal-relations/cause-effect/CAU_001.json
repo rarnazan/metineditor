@@ -1,0 +1,27 @@
+{
+  "ID": "CAU_001",
+  "NAME": "CAUSE_EFFECT",
+  "CATEGORY": "CAUSAL_RELATIONS",
+  "PURPOSE": "Nedenden sonuca doğal bağ.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Anlatı adımı bir sonucu açıklıyorsa.",
+  "MECHANISM": [
+    "NEDEN",
+    "SONUC"
+  ],
+  "EXPECTED_OUTPUT": "Cümleler/adımlar arasında açık ve doğru bağıntı.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_001",
+    "SIN_005"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sebep-sonuç yerine sıralama koymak.",
+  "VALIDATION": "Sonuç nedenden mantıksal olarak çıkıyor mu?",
+  "NATURALNESS_CONSTRAINT": "Bağıntı bağlaçla zorlanmaz; bilginin sırası zaten ilişkiyi taşır.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "neden",
+    "sonuç"
+  ]
+}

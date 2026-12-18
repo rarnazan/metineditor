@@ -1,0 +1,28 @@
+{
+  "ID": "TRN_002",
+  "NAME": "RELATION_CHECK",
+  "CATEGORY": "TRANSITIONS",
+  "PURPOSE": "Her ardışık cümle çifti için bağıntıyı denetlemek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Taslak denetiminde.",
+  "MECHANISM": [
+    "CIFT_TARA",
+    "BAGINTI_ADI_YAZ",
+    "BAGLANTISIZI_SIL"
+  ],
+  "EXPECTED_OUTPUT": "Bilgiden bilgiye mekanik olmayan geçiş.",
+  "COMPATIBLE_MECHANISMS": [
+    "CAU_001",
+    "NAT_003"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Bağıntı etiketini zorlayıp işlevsiz cümleyi korumak.",
+  "VALIDATION": "Bağıntısı yazılamayan cümle silindi mi?",
+  "NATURALNESS_CONSTRAINT": "Geçiş cümlesi kendi başına dikkat çekmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "cümle",
+    "bağıntı"
+  ]
+}

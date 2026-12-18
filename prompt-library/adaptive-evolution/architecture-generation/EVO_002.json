@@ -1,0 +1,29 @@
+{
+  "ID": "EVO_002",
+  "NAME": "GENERATE_TOPIC_ARCHITECTURE",
+  "CATEGORY": "ADAPTIVE_EVOLUTION",
+  "PURPOSE": "Konuya özel yeni anlatım mimarisi üretmek.",
+  "INPUT": "Konu ve doğrulanmış bilgiler (VERIFIED_KNOWLEDGE); gerçek ile varsayım ayrımı.",
+  "ACTIVATION_CONDITION": "Mevcut mimariler konuya uymuyorsa.",
+  "MECHANISM": [
+    "KONU_NEDENSELLIGI",
+    "ADIM_SIRASI",
+    "TAMAMLANMA_NOKTALARI",
+    "DENETIM"
+  ],
+  "EXPECTED_OUTPUT": "Mekanizma ve mimarilerin konuya göre yeniden kurulması.",
+  "COMPATIBLE_MECHANISMS": [
+    "ARC_008",
+    "EVO_001"
+  ],
+  "CONFLICTING_MECHANISMS": [],
+  "FAILURE_CONDITION": "Sabit şablonu yeni isim altında tekrarlamak.",
+  "VALIDATION": "Yeni mimari bu konunun nedenselliğinden mi türedi?",
+  "NATURALNESS_CONSTRAINT": "Evrim katı kuralları değiştirmez.",
+  "VERSION": "1.0",
+  "STATUS": "VALIDATED",
+  "KEYWORDS": [
+    "mimari",
+    "yeni"
+  ]
+}
