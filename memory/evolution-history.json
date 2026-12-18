@@ -1,4 +1,20 @@
 {
   "note": "Kullanım kayıtları (hangi mekanizma/mimari ile hangi metin üretildi). Performans alanı yok. 'python3 scripts/kutuphane.py kaydet' ile eklenir.",
-  "records": []
+  "records": [
+    {
+      "date": "2026-12-18",
+      "topic": "Yapay zeka ile para kazanma",
+      "architecture": "ECONOMY + assumption hook (ARC_005,HOOK_001,SIN_001,CMP_002)",
+      "mechanisms": [
+        "ARC_005",
+        "HOOK_001",
+        "SIN_001",
+        "CMP_002"
+      ],
+      "words": 138,
+      "estimated_seconds": 59.1,
+      "outcome": "onaylı",
+      "notes": "tek ajan; Brannan olgusu WebSearch ile doğrulandı"
+    }
+  ]
 }
