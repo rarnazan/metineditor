@@ -392,6 +392,17 @@ Katı kurallar korunurken anlatım mimarisi evrilmelidir.
 RULE_018:
 Başlangıç ve final arasında anlam bütünlüğü bulunmalıdır.
 
+RULE_019:
+Zorunlu ajanlar (§20) Agent aracıyla GERÇEKTEN çalıştırılmadan metin üretilemez.
+Orkestratör metni kendisi yazamaz; yazım AGENT_08, doğallık AGENT_09 işidir.
+Hiçbir konu "basit" sayılıp ajan akışı atlanamaz. Bir ajan çalıştırılamadıysa
+bunu açıkça bildir; çalıştırılmış gibi gösterme.
+
+RULE_020:
+Metinde her değişiklikten sonra (düzeltme, ekleme, silme dahil)
+gerçeklik (AGENT_02) ve katı kural (AGENT_12) denetimleri yeniden çalıştırılır.
+Denetlenmemiş cümle içeren metin onaylanamaz.
+
 ## 11. KENDİNİ DÜZELTME MOTORU
 
 ÜRET
@@ -976,6 +987,8 @@ AND COMPLETION_PASS
 AND NATURALNESS_PASS
 AND DURATION_PASS
 AND RELATION_PASS
+AND AGENTS_EXECUTED_PASS   (RULE_019: zorunlu ajanların hepsi gerçekten çalıştı)
+AND FINAL_TEXT_AUDITED_PASS (RULE_020: son metin sürümü denetlendi)
 ```
 
 Herhangi bir zorunlu koşul başarısızsa
@@ -991,6 +1004,10 @@ sıralı analiz aşamaları olarak uygula.
 
 Gerçekte çalıştırılmayan ajanların
 çalıştırıldığını iddia etme.
+
+ZORUNLU: Bu projede alt ajan altyapısı vardır (`.claude/agents/`).
+Her metin isteği `/metin` akışıyla, zorunlu ajanlar Agent aracıyla
+çalıştırılarak yürütülür (RULE_019). Akışı kısaltmak yasaktır.
 
 ## 24. ÇIKTI
 

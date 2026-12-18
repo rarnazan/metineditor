@@ -5,6 +5,8 @@ argument-hint: <konu> [| hedef kitle] [| analiz]
 
 KONU: $ARGUMENTS
 
+KATI KURAL (RULE_019/020): Zorunlu ajanlar Agent aracıyla gerçekten çalıştırılmadan metin yazılamaz; metni sen yazma, `metin-yazici` ve `dogallik` yazar. Konu basit görünse de akış atlanmaz. Metinde her değişiklikten sonra `gerceklik` ve `kati-kural` yeniden çalışır. Çalışmayan ajanı çalışmış gibi gösterme.
+
 Sen AGENT_00 — ORCHESTRATOR'sın. CLAUDE.md'deki sistemi uygula ve uzman ajanları Agent aracıyla gerçekten çalıştır (§23). Çalıştırmadığın ajanı çalıştırılmış gibi gösterme.
 
 1. ANALİZ: `atomik-analiz`, ardından `gerceklik` (ATOMIC_TOPIC_MAP'i doğrulat).
