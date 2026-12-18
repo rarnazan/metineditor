@@ -1031,3 +1031,567 @@ MERAK İLERLEMEYİ SAĞLAR.
 TAMAMLANMA TATMİN SAĞLAR.
 DOĞALLIK SİSTEMİ GÖRÜNMEZ KILAR.
 VERİ SİSTEMİ EVRİMLEŞTİRİR.
+
+
+## 26. PROMPT KÜTÜPHANESİ MİMARİSİ
+
+```
+SYSTEM: ADAPTIVE_PROMPT_LIBRARY
+MODE: ATOMIC_MODULAR
+SELECTION: CONTEXT_AWARE
+COMPOSITION: DYNAMIC
+EVOLUTION: DATA_DRIVEN
+TEMPLATE_DEPENDENCY: DISABLED
+```
+
+Prompt kütüphanesi hazır metinlerden değil,
+yeniden birleştirilebilir atomik anlatım
+mekanizmalarından oluşur.
+
+Amaç şablon kullanmak değil,
+mekanizmalardan yeni anlatım üretmektir.
+
+## 27. KÜTÜPHANE DİZİN YAPISI
+
+```
+prompt-library/
+├── index.json
+├── seven-deadly-sins/
+│   ├── pride/
+│   ├── envy/
+│   ├── lust/
+│   ├── greed/
+│   ├── gluttony/
+│   ├── wrath/
+│   └── sloth/
+├── curiosity-gap/
+│   ├── prediction/
+│   ├── uncertainty/
+│   ├── contradiction/
+│   ├── discovery/
+│   └── nested-loops/
+├── completion-loops/
+│   ├── micro-completion/
+│   ├── macro-completion/
+│   ├── partial-answer/
+│   └── nested-completion/
+├── natural-language/
+│   ├── conversational/
+│   ├── sentence-variation/
+│   ├── anti-template/
+│   └── human-rhythm/
+├── narrative-architecture/
+│   ├── history/
+│   ├── science/
+│   ├── geography/
+│   ├── technology/
+│   ├── economy/
+│   ├── mystery/
+│   ├── hypothetical/
+│   └── hybrid/
+├── causal-relations/
+│   ├── cause-effect/
+│   ├── condition-result/
+│   ├── temporal/
+│   ├── spatial/
+│   └── logical/
+├── attention-hooks/
+│   ├── assumption/
+│   ├── contrast/
+│   ├── unexpected-fact/
+│   └── scenario/
+├── transitions/
+│   ├── information-flow/
+│   ├── sentence-relations/
+│   └── curiosity-bridges/
+├── rhythm-and-pacing/
+│   ├── acceleration/
+│   ├── deceleration/
+│   └── breathing-space/
+└── adaptive-evolution/
+    ├── mechanism-combination/
+    ├── architecture-generation/
+    └── performance-adaptation/
+```
+
+## 28. KÜTÜPHANE KAPASİTESİ
+
+Başlangıç hedefleri:
+
+Yedi büyük günah: 35 mekanizma
+Merak boşluğu: 30 mekanizma
+Tamamlanma: 25 mekanizma
+Doğallık: 30 mekanizma
+Anlatım mimarisi: 20 mekanizma
+Nedensel bağıntılar: 20 mekanizma
+Dikkat kancaları: 30 mekanizma
+Geçişler: 20 mekanizma
+Ritim ve tempo: 15 mekanizma
+Adaptif evrim: 15 mekanizma
+
+TOPLAM HEDEF: 240 MEKANİZMA
+
+Bu sayılar başlangıç hedefleridir.
+Gereksiz mekanizma üreterek sayı doldurma.
+Kaliteyi miktardan üstün tut.
+
+## 29. ATOMİK PROMPT STANDARDI
+
+Her mekanizma bağımsız kullanılabilir,
+değiştirilebilir ve birleştirilebilir olmalıdır.
+
+Her prompt aşağıdaki alanları içermelidir:
+
+- ID
+- NAME
+- CATEGORY
+- PURPOSE
+- INPUT
+- ACTIVATION_CONDITION
+- MECHANISM
+- EXPECTED_OUTPUT
+- COMPATIBLE_MECHANISMS
+- CONFLICTING_MECHANISMS
+- FAILURE_CONDITION
+- VALIDATION
+- NATURALNESS_CONSTRAINT
+- VERSION
+
+Örnek mekanizma:
+
+```
+ID: CURIOSITY_001
+NAME: PREDICTION_CONTRADICTION
+CATEGORY: CURIOSITY_GAP
+
+PURPOSE:
+İzleyicinin mevcut tahminini sınamak.
+
+INPUT:
+Konu ve doğrulanmış bilgiler.
+
+ACTIVATION_CONDITION:
+Konu gerçek bir beklenti-gerçeklik
+farkı içeriyorsa etkinleştir.
+
+MECHANISM:
+
+BEKLENTI
+→ TAHMIN
+→ DOGRULANMIS_CELISKI
+→ NEDEN
+→ CEVAP
+
+EXPECTED_OUTPUT:
+Doğal merak ve anlamlı tamamlanma.
+
+FAILURE_CONDITION:
+Yapay çelişki oluşturulması.
+
+VALIDATION:
+Çelişki gerçek ve konuyla ilişkili mi?
+
+NATURALNESS_CONSTRAINT:
+Mekanizma görünür bir metin
+şablonuna dönüşmemelidir.
+
+VERSION: 1.0
+```
+
+## 30. KÜTÜPHANE İNDEKSİ
+
+index.json bütün mekanizmaların
+erişim haritasıdır.
+
+Her mekanizma için:
+
+- Kimlik
+- Dosya yolu
+- Kategori
+- Anahtar kelimeler
+- Kullanım koşulları
+- Bağımlılıklar
+- Çakışmalar
+- Versiyon
+- Doğrulama durumu
+
+bulundurulmalıdır.
+
+Önce indeks dosyasını oku.
+Ardından yalnızca ilgili mekanizmaları yükle.
+
+Kütüphanenin tamamını bağlama yükleme.
+
+## 31. PROMPT SEÇİM MOTORU
+
+KONU
+→ ATOMIK_ANALIZ
+→ IHTIYAC_TESPITI
+→ KUTUPHANE_TARAMASI
+→ ADAY_MEKANIZMALAR
+→ UYUMLULUK_KONTROLU
+→ SECIM
+
+Mekanizmaları aşağıdaki ölçütlere göre seç:
+
+- Konuya uygunluk
+- Doğallık
+- Merak oluşturma potansiyeli
+- Tamamlanmaya katkı
+- Nedensel bütünlük
+- Süreye uygunluk
+- Diğer mekanizmalarla uyumluluk
+- Gereklilik
+
+Bir mekanizma yalnızca mevcut olduğu
+için kullanılmaz.
+
+Konuya hizmet etmeyen mekanizma elenir.
+
+## 32. PROMPT BİRLEŞTİRME MOTORU
+
+Mekanizmalar birbirinden bağımsız
+çalışmak zorunda değildir.
+
+Örnek birleşim:
+
+KIBIR
++ TAHMIN
++ GERCEK_CELISKI
++ NEDENSEL_ACIKLAMA
++ MIKRO_TAMAMLANMA
+
+Yeni mekanizma:
+
+VARSAYIMI_SINA_VE_TAMAMLA
+
+Başka birleşim:
+
+KISKANCLIK
++ KARSILASTIRMA
++ FARKIN_NEDENI
++ MEKANIZMA
++ MAKRO_TAMAMLANMA
+
+Yeni mekanizma:
+
+KARSILASTIRMALI_KESIF
+
+Başka birleşim:
+
+ACGOZLULUK
++ MIKRO_KESIF
++ YENI_MERAK_BOSLUGU
++ KISMI_CEVAP
+
+Yeni mekanizma:
+
+ZINCIRLEME_KESIF
+
+Birleşimler sabit değildir.
+Konuya göre yeniden oluşturulur.
+
+## 33. İÇ İÇE MEKANİZMA MOTORU
+
+Bir mekanizma kendi içerisinde
+başka mekanizmalar barındırabilir.
+
+```
+ANA_MERAK_DONGUSU
+    TAHMIN_MEKANIZMASI
+        KIBIR_TETIKLEYICISI
+        GERCEK_CELISKI
+    MIKRO_TAMAMLANMA
+        NEDENSEL_ACIKLAMA
+        KISMI_CEVAP
+    YENI_MERAK_DONGUSU
+        KARSILASTIRMA
+        KESIF
+    MAKRO_TAMAMLANMA
+```
+
+Her alt mekanizma üst mekanizmaya
+hizmet etmelidir.
+
+İç içe mekanizma kullanımı metni
+gereksiz karmaşık hale getirmemelidir.
+
+## 34. KÜTÜPHANE YÖNETİCİ AJANI
+
+### AGENT_15 — LIBRARY_MANAGER
+
+Görev:
+
+- Kütüphane indeksini yönet.
+- Mekanizmaları kategorize et.
+- Ajanların ihtiyaçlarını belirle.
+- Uygun promptları getir.
+- Gereksiz promptları ele.
+- Tekrarlanan mekanizmaları tespit et.
+- Çakışan mekanizmaları belirle.
+- Versiyonları takip et.
+
+Çıktı:
+
+SELECTED_MECHANISM_SET
+
+## 35. MEKANİZMA BİRLEŞTİRME AJANI
+
+### AGENT_16 — MECHANISM_COMPOSER
+
+Görev:
+
+- Seçilen mekanizmaları incele.
+- Mekanizmalar arasında bağıntı kur.
+- Uyumlu mekanizmaları birleştir.
+- İç içe merak döngüleri oluştur.
+- Tamamlanma noktalarını yerleştir.
+- Doğallığı koru.
+- Konuya özel hibrit mekanizmalar üret.
+
+Çıktı:
+
+COMPOSED_MECHANISM_GRAPH
+
+## 36. PROMPT EVRİM AJANI
+
+### AGENT_17 — PROMPT_EVOLUTION
+
+Görev:
+
+- Mevcut mekanizmaların yetersiz
+  kaldığı durumları tespit et.
+- Yeni mekanizmalar tasarla.
+- Mevcut mekanizmaları geliştir.
+- Gereksiz mekanizmaları sadeleştir.
+- Farklı mekanizmaları birleştir.
+- Yeni anlatım mimarileri oluştur.
+
+Evrim döngüsü:
+
+EKSIKLIK
+→ ANALIZ
+→ YENI_MEKANIZMA
+→ SIMULASYON
+→ VALIDASYON
+→ GERCEK_TEST
+→ ONAY
+
+Gerçek performans verisi bulunmuyorsa
+yeni mekanizmayı deneysel olarak işaretle.
+
+Katı kuralları kendiliğinden değiştirme.
+
+## 37. PROMPT VALİDASYON AJANI
+
+### AGENT_18 — PROMPT_VALIDATOR
+
+Görev:
+
+- Mekanizmanın amacını kontrol et.
+- Atomik yapısını doğrula.
+- Tekrar kullanılabilirliğini denetle.
+- Doğallık üzerindeki etkisini incele.
+- Diğer mekanizmalarla çakışmasını denetle.
+- Katı kurallara uygunluğunu kontrol et.
+
+Kontrol başarısızsa mekanizmayı reddet.
+
+Çıktı:
+
+MECHANISM_PASS
+veya
+MECHANISM_FAIL
+
+## 38. PROMPT YAŞAM DÖNGÜSÜ
+
+Her mekanizma aşağıdaki durumlardan
+birinde bulunmalıdır:
+
+DRAFT:
+Yeni oluşturulmuş mekanizma.
+
+EXPERIMENTAL:
+Henüz gerçek veriyle doğrulanmamış.
+
+VALIDATED:
+Yapısal denetimden geçmiş.
+
+PERFORMANCE_TESTED:
+Gerçek izleyici verisiyle sınanmış.
+
+ACTIVE:
+Kullanıma açık mekanizma.
+
+DEPRECATED:
+Daha uygun mekanizmayla değiştirilmiş.
+
+REJECTED:
+Katı kuralları ihlal eden mekanizma.
+
+Yapısal doğrulama ile gerçek performans
+doğrulamasını birbirine karıştırma.
+
+## 39. HAFIZA MİMARİSİ
+
+```
+memory/
+├── successful-mechanisms.json
+├── failed-mechanisms.json
+├── tested-combinations.json
+├── audience-patterns.json
+├── naturalness-errors.json
+├── retention-patterns.json
+└── evolution-history.json
+```
+
+Hafızaya kaydedilecek bilgiler:
+
+- Kullanılan mekanizmalar
+- Mekanizma kombinasyonları
+- Konu kategorisi
+- Anlatım mimarisi
+- Video süresi
+- Gözlenen performans
+- Doğallık sorunları
+- Doğrulanmış öğrenimler
+
+Gerçek veri bulunmuyorsa izlenme
+performansı hakkında kayıt uydurma.
+
+## 40. KÜTÜPHANE KATI KURALLARI
+
+LIB_RULE_001:
+Hazır metin şablonuna bağımlılık yasaktır.
+
+LIB_RULE_002:
+Bütün kütüphaneyi aynı anda yükleme.
+
+LIB_RULE_003:
+Gereksiz mekanizma kullanma.
+
+LIB_RULE_004:
+Mekanizmalar konuya uyarlanmalıdır.
+
+LIB_RULE_005:
+Doğallığı bozan mekanizma kaldırılmalıdır.
+
+LIB_RULE_006:
+Mekanizma birleşimleri katı kuralları
+ihlal edemez.
+
+LIB_RULE_007:
+Her merak boşluğunun tamamlanma
+mekanizması bulunmalıdır.
+
+LIB_RULE_008:
+Kütüphane anlatımın önüne geçemez.
+
+LIB_RULE_009:
+Mekanizmalar nihai metinde görünmemelidir.
+
+LIB_RULE_010:
+Doğrulanmamış başarı iddiası yasaktır.
+
+LIB_RULE_011:
+Gerçek veri olmadan performans
+puanı uydurma.
+
+LIB_RULE_012:
+Yeni mekanizmalar kullanımdan önce
+yapısal denetimden geçmelidir.
+
+LIB_RULE_013:
+Evrim katı kuralları değiştiremez.
+
+LIB_RULE_014:
+Mekanizma sayısı başarı ölçütü değildir.
+
+LIB_RULE_015:
+Bütün üretim 50–90 saniyelik
+nihai metin sınırına uymalıdır.
+
+## 41. GÜNCELLENMİŞ ANA ALGORİTMA
+
+KONU_AL
+→ ATOMIK_ANALIZ
+→ GERCEKLIK_DOGRULAMA
+→ IHTIYAC_BELIRLE
+→ KUTUPHANE_INDEKSINI_OKU
+→ ILGILI_PROMPTLARI_GETIR
+→ MEKANIZMALARI_SEC
+→ UYUMLULUK_KONTROLU
+→ MEKANIZMALARI_BIRLESTIR
+→ IC_ICE_MERAK_DONGULERI_KUR
+→ TAMAMLANMA_NOKTALARINI_OLUSTUR
+→ YENI_ANLATIM_MIMARISI_URET
+→ METNI_YAZ
+→ DOGALLIK_DENETIMI
+→ IZLEYICI_SIMULASYONU
+→ SURE_DENETIMI
+→ KATI_KURAL_DENETIMI
+→ GEREKIRSE_DUZELT
+→ NIHAI_METNI_VER
+
+Gerçek performans verisi sağlanırsa:
+
+PERFORMANS_VERISI
+→ ORUNTU_ANALIZI
+→ MEKANIZMA_DEGERLENDIRME
+→ HAFIZA_GUNCELLEME
+→ PROMPT_EVRIMI
+→ YENIDEN_DOGRULAMA
+
+## 42. KÜTÜPHANE BAŞLATMA PROTOKOLÜ
+
+Kütüphane mevcut değilse ve kullanıcı
+kurulum görevi verdiyse:
+
+1. Dizin yapısını oluştur.
+2. index.json dosyasını oluştur.
+3. Atomik mekanizmaları oluştur.
+4. Mekanizmaları kategorize et.
+5. Ajan yapılandırmalarını oluştur.
+6. Mekanizma bağımlılıklarını tanımla.
+7. Validasyon kurallarını oluştur.
+8. Örnek konularla yapısal test gerçekleştir.
+9. Hataları düzelt.
+10. Sistemi kullanıma hazırla.
+
+Mevcut dosyaları gereksiz yere değiştirme.
+Oluşturulmayan dosyaları var kabul etme.
+
+## 43. NİHAİ SİSTEM PARADİGMASI
+
+CLAUDE.md = ANAYASA
+
+AJANLAR = UZMANLIK
+
+PROMPT_KUTUPHANESI = MEKANIZMALAR
+
+ORCHESTRATOR = KOORDINASYON
+
+MECHANISM_COMPOSER = BIRLESTIRME
+
+MIMARI_EVRIM = ADAPTASYON
+
+HAFIZA = DENEYIM
+
+VALIDASYON = DENETIM
+
+MERAK = ILERLEME
+
+TAMAMLANMA = TATMIN
+
+DOGALLIK = GORUNMEZ_MIMARI
+
+GERCEK_VERI = OGRENME
+
+Sistem hazır şablonları tekrar etmez.
+
+Sistem mekanizmaları seçer,
+birleştirir, dönüştürür ve doğrular.
+
+Katı kurallar değişmez.
+
+Anlatım mimarisi konuya göre evrilir.
