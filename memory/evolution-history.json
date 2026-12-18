@@ -1,4 +1,26 @@
 {
   "note": "Kullanım kayıtları (hangi mekanizma/mimari ile hangi metin üretildi). Performans alanı yok. 'python3 scripts/kutuphane.py kaydet' ile eklenir.",
-  "records": []
+  "records": [
+    {
+      "date": "2026-12-18",
+      "topic": "Osmanlı olmasaydı",
+      "architecture": "hibrit: varsayımsal koşul zinciri + olgu bloğu + benzer durum (Ankara 1402) + açık varsayım kapanışı",
+      "mechanisms": [
+        "ARC_007",
+        "CUR_002",
+        "HOOK_004",
+        "CAU_002",
+        "CMP_001",
+        "CMP_002",
+        "CUR_005",
+        "TRN_001",
+        "SIN_005",
+        "SIN_007"
+      ],
+      "words": 122,
+      "estimated_seconds": 52.3,
+      "outcome": "onaylı",
+      "notes": "1 optimizasyon turu; gerçeklik ve katı kural son sürümde PASS"
+    }
+  ]
 }

@@ -36,6 +36,24 @@
       "source": "gerceklik denetimi",
       "error": "Aynı cümlede farklı çağlara ait aktörler (Safevi/Memlük/Habsburg) ve konunun var olduğu olayın yokluk senaryosuna kanıt gibi kullanılması",
       "mechanism": "ARC_007"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural/gerceklik denetimi, 'Osmanlı olmasaydı' ikinci çalışma",
+      "error": "Kapanışta dayanaksız 'en olası tablo' iddiası, 'kesin cevap yok' ile çelişti (varsayımı olasılık sıralamasına çevirdi)",
+      "mechanism": "CUR_002"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural/gerceklik denetimi, 'Osmanlı olmasaydı' ikinci çalışma",
+      "error": "'Yani ...' özet cümlesi önceki cümleyle aynı belirsizliği tekrarladı",
+      "mechanism": "CMP_002"
+    },
+    {
+      "date": "2026-12-18",
+      "source": "kati-kural/gerceklik denetimi, 'Osmanlı olmasaydı' ikinci çalışma",
+      "error": "Geçiş cümlesi ('Osmanlı da bir kez ağır sarsıldı') önceki cümlede özne olmadığı için kopuktu",
+      "mechanism": "TRN_001"
     }
   ]
 }
