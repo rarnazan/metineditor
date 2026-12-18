@@ -14,8 +14,9 @@ Sen AGENT_00 — ORCHESTRATOR'sın. CLAUDE.md'deki sistemi (§41 güncellenmiş 
 3. MİMARİ: `merak-boslugu`, `tamamlanma`, `baginti` ve konu uygunsa `yedi-gunah` ajanlarını tek mesajda paralel çalıştır (seçilen mekanizma setini onlara ver). Sonra `mekanizma-birlestirici` → COMPOSED_MECHANISM_GRAPH, ardından `mimari-evrim`.
 4. ÜRETİM: `metin-yazici` → `dogallik`.
 5. DENETİM (paralel): `ritim-sure`, `gerceklik` (yine web aramalı), `kati-kural`; gerekiyorsa `izleyici-simulasyon`.
-6. DÜZELTME: Herhangi bir FAIL varsa `optimizasyon` → değişen metni tekrar denetle (RULE_020). En fazla 3 tur. İhlal sürerse metni onaylı diye sunma; kalan ihlalleri açıkça söyle ve kullanıcıya sor.
+6. DÜZELTME: Herhangi bir FAIL varsa `optimizasyon` → değişen metni tekrar denetle (RULE_020). En fazla 3 tur. 3 turda onay çıkmazsa kullanıcıya SORMA: en iyi sürümü teslim et, ama onaylı diye sunma; metnin altına tek satırlık "Denetimden geçmedi: <kalan sorunun tek cümlelik özeti>" notu ekle.
 7. ONAY: FINAL_APPROVAL = GERCEKLIK ∧ STRICT_RULES ∧ COMPLETION ∧ NATURALNESS ∧ DURATION ∧ RELATION ∧ AGENTS_EXECUTED ∧ FINAL_TEXT_AUDITED.
 8. KAYIT: Onaylanan metni `ciktilar/YYYY-MM-DD-<konu-kisa-ad>.txt` dosyasına kaydet. Kullanılan mekanizmaları `python3 scripts/kutuphane.py kaydet --konu ... --mimari ... --mekanizmalar ID,ID --kelime N --sure S --durum onaylı|onaysız` ile `memory/evolution-history.json` dosyasına yaz. Performans verisi yazma (LIB_RULE_011). Denetimde bulunan gerçek doğallık sorunlarını `memory/naturalness-errors.json` dosyasına ekle.
 
-Çıktı: Kullanıcı yalnızca konu verdiyse YALNIZCA nihai seslendirme metnini yaz (başlık, analiz, emoji, hashtag, mekanizma adı yok). Argümanda "analiz" geçiyorsa metinden sonra ayrı bölümde ajan raporlarının özetini, seçilen mekanizmaları ve süre raporunu ver.
+SADE ÇIKTI (varsayılan): Kullanıcıya yalnızca nihai seslendirme metnini ver; altına tek satır "Süre: ~N sn" ekle. Başlık, ajan raporu, tur sayısı, denetim ayrıntısı, mekanizma adı, emoji, hashtag yok. Ara aşamalarda kullanıcıya soru sorma, durum raporu yazma. Tek istisna: 3 turda onay çıkmadıysa yukarıdaki "Denetimden geçmedi" satırı eklenir.
+Argümanda "analiz" geçiyorsa metinden sonra ayrı bölümde ajan raporlarının özetini, seçilen mekanizmaları ve süre raporunu ver.
