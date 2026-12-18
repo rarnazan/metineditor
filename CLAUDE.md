@@ -393,15 +393,21 @@ RULE_018:
 Başlangıç ve final arasında anlam bütünlüğü bulunmalıdır.
 
 RULE_019:
-Zorunlu ajanlar (§20) Agent aracıyla GERÇEKTEN çalıştırılmadan metin üretilemez.
-Orkestratör metni kendisi yazamaz; yazım AGENT_08, doğallık AGENT_09 işidir.
-Hiçbir konu "basit" sayılıp ajan akışı atlanamaz. Bir ajan çalıştırılamadıysa
-bunu açıkça bildir; çalıştırılmış gibi gösterme.
+Zorunlu roller (§20: analiz, gerçeklik, merak, tamamlanma, bağıntı, mimari,
+yazım, doğallık, ritim/süre, katı kural denetimi) her metinde ÇALIŞTIRILIR.
+Varsayılan kip SINGLE_AGENT'tır (§44): roller tek modelde, sıralı aşamalar olarak
+yürütülür. Alt ajan (Agent aracı) ON_DEMAND çağrılır: konunun olgusal riski yüksekse
+(tarih, bilim, sayı, kontrafaktüel), tek denetim kritik hata bulursa veya kullanıcı
+ajanlı kip isterse. Hiçbir rol atlanamaz; çalıştırılmayan rol çalıştırılmış gibi
+gösterilemez (§23). Ajanlı kipte orkestratör metni kendisi yazamaz;
+yazım AGENT_08, doğallık AGENT_09 işidir.
 
 RULE_020:
-Metinde her değişiklikten sonra (düzeltme, ekleme, silme dahil)
-gerçeklik (AGENT_02) ve katı kural (AGENT_12) denetimleri yeniden çalıştırılır.
-Denetlenmemiş cümle içeren metin onaylanamaz.
+Nihai metin sürümü en az bir kez TEK_DENETIM'den geçer: gerçeklik (AGENT_02),
+katı kurallar (AGENT_12), süre ve doğallık tek geçişte denetlenir.
+Düzeltme yapıldıysa (MAX_REVISION: 1) yalnızca değişen cümleler yeniden denetlenir.
+Denetlenmemiş cümle içeren metin onaylanamaz. Revizyon sonrası kritik ihlal sürerse
+metin onaylı sunulmaz; "Denetimden geçmedi" notuyla teslim edilir.
 
 ## 11. KENDİNİ DÜZELTME MOTORU
 
@@ -835,7 +841,7 @@ ANALIZ
 → DENETIM
 → DOGRULAMA
 
-Maksimum düzeltme turu: 3
+Maksimum düzeltme turu: 1 (§44 MAX_REVISION)
 
 Katı kural ihlali devam ediyorsa
 metni onaylanmış olarak sunma.
@@ -987,7 +993,7 @@ AND COMPLETION_PASS
 AND NATURALNESS_PASS
 AND DURATION_PASS
 AND RELATION_PASS
-AND AGENTS_EXECUTED_PASS   (RULE_019: zorunlu ajanların hepsi gerçekten çalıştı)
+AND ROLES_EXECUTED_PASS    (RULE_019: zorunlu rollerin hepsi gerçekten çalıştı)
 AND FINAL_TEXT_AUDITED_PASS (RULE_020: son metin sürümü denetlendi)
 ```
 
@@ -1005,9 +1011,9 @@ sıralı analiz aşamaları olarak uygula.
 Gerçekte çalıştırılmayan ajanların
 çalıştırıldığını iddia etme.
 
-ZORUNLU: Bu projede alt ajan altyapısı vardır (`.claude/agents/`).
-Her metin isteği `/metin` akışıyla, zorunlu ajanlar Agent aracıyla
-çalıştırılarak yürütülür (RULE_019). Akışı kısaltmak yasaktır.
+Bu projede alt ajan altyapısı vardır (`.claude/agents/`). Varsayılan kip
+SINGLE_AGENT'tır (§44); ajanlı kip ON_DEMAND çağrılır (RULE_019).
+Zorunlu roller hiçbir kipte atlanamaz.
 
 ## 24. ÇIKTI
 
@@ -1656,8 +1662,7 @@ Minimum bağlam.
 Minimum tekrar.
 Maksimum anlatım kalitesi.
 
-> Uygulama notu: Bu protokol RULE_019/RULE_020 (zorunlu ajanlar, her değişiklikten sonra yeniden denetim)
-> ve §18 AGENT_13 (en fazla 3 düzeltme turu) ile çakışır: SINGLE_AGENT / MAX_REVISION: 1 bunları gevşetir.
-> §21 gereği çatışmada katı kurallar önceliklidir; RULE_019/020 değiştirilene kadar bu bölümün
-> token tasarrufu maddeleri (tüm kütüphaneyi yükleme, uzun rapor aktarma, alternatif metin üretme,
-> iç analiz gösterme) geçerlidir, ajan çalıştırma ve denetim sayısına ilişkin maddeleri ise katı kurallar sınırlar.
+> Uygulama notu: Bu protokol RULE_019/RULE_020 ve AGENT_13 tur sınırıyla uyumlu hâle getirildi:
+> varsayılan SINGLE_AGENT, alt ajanlar ON_DEMAND, en fazla 1 revizyon, tek denetim.
+> Katı kurallar, süre sınırı ve zorunlu roller değişmedi; yalnızca bunların kaç ajanla
+> ve kaç turda yürütüldüğü değişti. Çatışmada §21 önceliği geçerlidir.

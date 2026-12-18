@@ -1,22 +1,25 @@
 ---
-description: Verilen konu için prompt kütüphanesi ve çok ajanlı akışla 50–90 sn'lik seslendirmeye hazır YouTube metni üretir
-argument-hint: <konu> [| hedef kitle] [| analiz]
+description: Verilen konu için prompt kütüphanesi ile 50–90 sn'lik seslendirmeye hazır YouTube metni üretir (varsayılan tek ajan; "| ajanlı" ile çok ajanlı)
+argument-hint: <konu> [| hedef kitle] [| ajanlı] [| analiz]
 ---
 
 KONU: $ARGUMENTS
 
-KATI KURAL (RULE_019/020): Zorunlu ajanlar Agent aracıyla gerçekten çalıştırılmadan metin yazılamaz; metni sen yazma, `metin-yazici` ve `dogallik` yazar. Konu basit görünse de akış atlanmaz. Metinde her değişiklikten sonra `gerceklik` ve `kati-kural` yeniden çalışır. Çalışmayan ajanı çalışmış gibi gösterme. Orkestratör olarak sen yalnızca koordine eder, dosya yazar ve ajan çıktılarını birbirine aktarırsın.
+Sen AGENT_00 — ORCHESTRATOR'sın. CLAUDE.md'yi (özellikle §41 algoritma, §44 token protokolü, RULE_019/020) uygula.
 
-Sen AGENT_00 — ORCHESTRATOR'sın. CLAUDE.md'deki sistemi (§41 güncellenmiş ana algoritma) uygula. Ajanlar birbirini çağıramaz; çıktıları dosya olarak scratchpad'e yazıp sonraki ajana dosya yolunu ver.
+## KİP SEÇİMİ (RULE_019, §44)
+- Varsayılan: SINGLE_AGENT. Roller tek modelde, sıralı aşamalar olarak yürütülür. Alt ajan çağırma.
+- AJANLI KİP: Argümanda "ajanlı" geçiyorsa VEYA konunun olgusal riski yüksekse (tarih, bilim, sayı, "olmasaydı" türü kontrafaktüel) VEYA tek denetim kritik hata bulursa, ilgili rolleri `.claude/agents/` ajanlarıyla çalıştır. Ajanlı kipte metni sen yazma (`metin-yazici` → `dogallik`); ajanlar birbirini çağıramaz, çıktıları dosya olarak scratchpad'e yazıp yol ver; uzun rapor aktarma.
+- Hiçbir kipte zorunlu rol atlanmaz; çalıştırılmayan rolü çalışmış gibi gösterme.
 
-1. ANALİZ: `atomik-analiz`, ardından `gerceklik` (web aramasıyla; ATOMIC_TOPIC_MAP'i doğrulat).
-2. KÜTÜPHANE: `kutuphane-yoneticisi` → SELECTED_MECHANISM_SET (index.json önce; tüm kütüphaneyi yükleme). Uygun mekanizma yoksa `prompt-evrim` → `prompt-validator`; doğrulanmadan yeni mekanizma kullanılmaz.
-3. MİMARİ: `merak-boslugu`, `tamamlanma`, `baginti` ve konu uygunsa `yedi-gunah` ajanlarını tek mesajda paralel çalıştır (seçilen mekanizma setini onlara ver). Sonra `mekanizma-birlestirici` → COMPOSED_MECHANISM_GRAPH, ardından `mimari-evrim`.
-4. ÜRETİM: `metin-yazici` → `dogallik`.
-5. DENETİM (paralel): `ritim-sure`, `gerceklik` (yine web aramalı), `kati-kural`; gerekiyorsa `izleyici-simulasyon`.
-6. DÜZELTME: Herhangi bir FAIL varsa `optimizasyon` → değişen metni tekrar denetle (RULE_020). En fazla 3 tur. 3 turda onay çıkmazsa kullanıcıya SORMA: en iyi sürümü teslim et, ama onaylı diye sunma; metnin altına tek satırlık "Denetimden geçmedi: <kalan sorunun tek cümlelik özeti>" notu ekle.
-7. ONAY: FINAL_APPROVAL = GERCEKLIK ∧ STRICT_RULES ∧ COMPLETION ∧ NATURALNESS ∧ DURATION ∧ RELATION ∧ AGENTS_EXECUTED ∧ FINAL_TEXT_AUDITED.
-8. KAYIT: Onaylanan metni `ciktilar/YYYY-MM-DD-<konu-kisa-ad>.txt` dosyasına kaydet. Kullanılan mekanizmaları `python3 scripts/kutuphane.py kaydet --konu ... --mimari ... --mekanizmalar ID,ID --kelime N --sure S --durum onaylı|onaysız` ile `memory/evolution-history.json` dosyasına yaz. Performans verisi yazma (LIB_RULE_011). Denetimde bulunan gerçek doğallık sorunlarını `memory/naturalness-errors.json` dosyasına ekle.
+## AKIŞ (ANALIZ → MEKANIZMA_SEC → METNI_YAZ → TEK_DENETIM → FINAL)
+1. ANALİZ: Konuyu atomik ayır, ana mekanizmayı ve ana merak boşluğunu belirle, kapsamı 90 sn'ye daralt. Olgusal riski yüksekse WebSearch ile doğrula; gerçek/varsayım ayrımını baştan yap. Aynı bilgiyi tekrar analiz etme.
+2. MEKANİZMA SEÇİMİ: Önce `prompt-library/index.json`; `python3 scripts/kutuphane.py ara <kelime>` ile aday bul, yalnızca seçilenleri `getir` ile oku. Tüm kütüphaneyi yükleme. Uygun mekanizma yoksa eksikliği not et; doğrulanmamış yeni mekanizma kullanma.
+3. YAZ: Seçilen mekanizmalardan konuya özel anlatım kur (tetikleyici, merak, tamamlanma, doğallık, bağıntı rolleri). 117–210 kelime. Yasak kalıplar (§8) yok; tetikleyici/mekanizma adı metinde görünmez.
+4. TEK_DENETİM (tek geçiş): `python3 scripts/sure_hesapla.py` ile süre; gerçeklik (her olgu, çağ uyumu, gerçek/varsayım), katı kurallar RULE_001–020, ana soru–son cümle uyumu, tekrar, doğallık. Gerekirse `gerceklik` ve `kati-kural` ajanlarını çağır.
+5. REVİZYON (en fazla 1): Kritik ihlal varsa yalnızca ilgili cümleleri düzelt, yalnızca değişen cümleleri yeniden denetle. Kritik hata yoksa yeniden yazma.
+6. FINAL: Onay koşulları (§22): gerçeklik, katı kurallar, tamamlanma, doğallık, süre, bağıntı, roller çalıştı, son metin denetlendi. Revizyondan sonra kritik ihlal sürüyorsa kullanıcıya SORMA; en iyi sürümü teslim et ama onaylı diye sunma, altına tek satır ekle: "Denetimden geçmedi: <kalan sorunun tek cümlelik özeti>".
+7. KAYIT: Metni `ciktilar/YYYY-MM-DD-<konu-kisa-ad>.txt` olarak kaydet (onaysızsa dosya adının sonuna `-onaysiz` ekle). `python3 scripts/kutuphane.py kaydet --konu ... --mimari ... --mekanizmalar ID,ID --kelime N --sure S --durum onaylı|onaysız`. Performans verisi yazma. Denetimde bulunan gerçek doğallık sorunlarını `memory/naturalness-errors.json` dosyasına ekle.
 
-SADE ÇIKTI (varsayılan): Kullanıcıya yalnızca nihai seslendirme metnini ver; altına tek satır "Süre: ~N sn" ekle. Başlık, ajan raporu, tur sayısı, denetim ayrıntısı, mekanizma adı, emoji, hashtag yok. Ara aşamalarda kullanıcıya soru sorma, durum raporu yazma. Tek istisna: 3 turda onay çıkmadıysa yukarıdaki "Denetimden geçmedi" satırı eklenir.
-Argümanda "analiz" geçiyorsa metinden sonra ayrı bölümde ajan raporlarının özetini, seçilen mekanizmaları ve süre raporunu ver.
+## ÇIKTI
+Kullanıcıya yalnızca nihai seslendirme metnini ver; altına tek satır "Süre: ~N sn". Başlık, rapor, tur sayısı, denetim ayrıntısı, mekanizma adı, alternatif metin, emoji, hashtag yok. Ara aşamalarda soru sorma, durum yazma. Tek istisna: yukarıdaki "Denetimden geçmedi" satırı. Argümanda "analiz" geçiyorsa metinden sonra ayrı bölümde kısa analiz ve süre raporu ver.

@@ -30,6 +30,10 @@ Repoyu Claude Code ile açın ve:
 
 Ya da yalnızca konuyu yazın; CLAUDE.md gereği doğrudan seslendirme metni üretilir.
 
+Varsayılan kip tek ajanlıdır (düşük token, CLAUDE.md §44). Çok ajanlı kip için argümana `| ajanlı` ekleyin;
+olgusal riski yüksek konularda (tarih, bilim, sayı, "olmasaydı" senaryoları) sistem ajanlı kipe kendisi geçer.
+Düzeltme en fazla 1 tur; ihlal sürerse metin "Denetimden geçmedi" notuyla teslim edilir.
+
 Süre kontrolü:
 
 ```
