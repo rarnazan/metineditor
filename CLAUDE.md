@@ -1607,3 +1607,57 @@ Bu bölüm kural değil, §16–§43'ün bu repodaki karşılıklarını göster
 - Hafıza: `memory/`. Gerçek veri yokken performans alanı yazılmaz (LIB_RULE_010/011).
 - Yaşam döngüsü: yeni mekanizma `DRAFT` olur; `kutuphane.py dogrula --yaz` yapısal denetimden geçeni `VALIDATED` yapar. `PERFORMANCE_TESTED` ve `ACTIVE` yalnızca gerçek izleyici verisiyle verilir (§38).
 - Başlangıç kütüphanesi, §28 hedeflerine zorlanmadan, her alt klasör için bir mekanizma ile kuruldu (§28: kaliteyi miktardan üstün tut).
+
+## 44. TOKEN OPTİMİZASYON PROTOKOLÜ
+
+```
+MODE: LOW_TOKEN_ADAPTIVE
+DEFAULT_EXECUTION: SINGLE_AGENT
+MULTI_AGENT: ON_DEMAND
+MAX_REVISION: 1
+OUTPUT: FINAL_SCRIPT_ONLY
+```
+
+### KURALLAR
+
+- Bütün ajanları aynı anda çalıştırma.
+- Uzmanlıkları mümkünse tek modelde birleştir.
+- Basit konularda alt ajan çağırma.
+- Kütüphanenin tamamını okuma.
+- Yalnızca gerekli mekanizmaları yükle.
+- Aynı bilgiyi tekrar analiz etme.
+- Ajanlar arasında uzun rapor aktarma.
+- Gereksiz alternatif metin üretme.
+- Kritik hata yoksa yeniden yazma.
+- İç analizleri çıktı olarak üretme.
+
+### KORUNACAK MEKANİZMALAR
+
+- Yedi büyük günah
+- Merak boşluğu
+- Tamamlanma duygusu
+- Doğallık
+- Katı kurallar
+- Adaptif mimari
+- 50–90 saniye süre sınırı
+
+### ÇALIŞMA DÖNGÜSÜ
+
+ANALIZ
+→ MEKANIZMA_SEC
+→ METNI_YAZ
+→ TEK_DENETIM
+→ FINAL
+
+### TEMEL İLKE
+
+Minimum işlem.
+Minimum bağlam.
+Minimum tekrar.
+Maksimum anlatım kalitesi.
+
+> Uygulama notu: Bu protokol RULE_019/RULE_020 (zorunlu ajanlar, her değişiklikten sonra yeniden denetim)
+> ve §18 AGENT_13 (en fazla 3 düzeltme turu) ile çakışır: SINGLE_AGENT / MAX_REVISION: 1 bunları gevşetir.
+> §21 gereği çatışmada katı kurallar önceliklidir; RULE_019/020 değiştirilene kadar bu bölümün
+> token tasarrufu maddeleri (tüm kütüphaneyi yükleme, uzun rapor aktarma, alternatif metin üretme,
+> iç analiz gösterme) geçerlidir, ajan çalıştırma ve denetim sayısına ilişkin maddeleri ise katı kurallar sınırlar.
